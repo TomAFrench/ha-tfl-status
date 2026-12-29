@@ -506,3 +506,61 @@ async def test_calendar_link_options(hass: HomeAssistant, setup) -> None:
     assert await submit(ical_enabled=True, ical_reset=False) == first
     assert await submit(ical_enabled=True, ical_reset=True) not in (None, first)
     assert await submit(ical_enabled=False, ical_reset=False) is None
+
+
+@pytest.mark.parametrize(
+    ("internal", "external", "step", "start"),
+    [
+        ("http://10.0.0.5:8123", "https://ha.example.com", "link", "https://ha."),
+        ("http://10.0.0.5:8123", None, "link_local", "http://10.0.0.5:8123/"),
+    ],
+)
+async def test_link_works_as_soon_as_it_is_shown(
+    hass: HomeAssistant, setup, hass_client_no_auth, internal, external, step, start
+) -> None:
+    """Nobody should have to submit the page first, or wait for a reload."""
+    await hass.config.async_update(internal_url=internal, external_url=external)
+    entry = await setup(journey_subentry("Work", WEAVER_TO_WORK))
+    client = await hass_client_no_auth()
+    flows = hass.config_entries.options
+    flow = await flows.async_init(entry.entry_id)
+    loaded = entry.runtime_data
+    result = await flows.async_configure(flow["flow_id"], {"ical_enabled": True})
+    assert result["step_id"] == step
+    url = result["description_placeholders"]["url"]
+    assert url.startswith(start)
+    path = url[url.index("/api/") :]
+    assert (await client.get(path)).status == 200
+    await hass.async_block_till_done()
+    assert entry.runtime_data is loaded
+    flows.async_abort(flow["flow_id"])
+    assert (await client.get(path)).status == 200
+
+
+@pytest.mark.parametrize("failing", ["live_status", "planned_status"])
+async def test_link_while_tfl_is_down(
+    hass: HomeAssistant, tfl, setup, hass_client_no_auth, failing
+) -> None:
+    """The page says that the link has to wait, as it gives an error until then."""
+    setattr(tfl, failing, 500)
+    tfl.apply()
+    entry = await setup(journey_subentry("Work", WEAVER_TO_WORK))
+    client = await hass_client_no_auth()
+    flows = hass.config_entries.options
+
+    async def show_link() -> tuple[dict[str, str] | None, int]:
+        flow = await flows.async_init(entry.entry_id)
+        values = {"ical_enabled": True}
+        if entry.options:
+            values["ical_reset"] = False
+        result = await flows.async_configure(flow["flow_id"], values)
+        url = result["description_placeholders"]["url"]
+        response = await client.get(url[url.index("/api/") :])
+        return result["errors"], response.status
+
+    assert await show_link() == ({"base": "not_ready"}, 503)
+    setattr(tfl, failing, 200)
+    tfl.apply()
+    await hass.config_entries.async_reload(entry.entry_id)
+    await hass.async_block_till_done()
+    assert await show_link() == ({}, 200)
