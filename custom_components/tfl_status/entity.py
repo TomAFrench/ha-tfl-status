@@ -7,7 +7,7 @@ from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import DOMAIN
-from .coordinator import TflCoordinator
+from .coordinator import TflConfigEntry, TflCoordinator
 from .models import Journey
 
 ATTRIBUTION = "Powered by TfL Open Data"
@@ -44,5 +44,15 @@ def device_info(subentry: ConfigSubentry, model: str) -> DeviceInfo:
         name=subentry.title,
         manufacturer="Transport for London",
         model=model,
+        entry_type=DeviceEntryType.SERVICE,
+    )
+
+
+def integration_device_info(entry: TflConfigEntry) -> DeviceInfo:
+    """Return a device for what covers all journeys."""
+    return DeviceInfo(
+        identifiers={(DOMAIN, entry.entry_id)},
+        name=entry.title,
+        manufacturer="Transport for London",
         entry_type=DeviceEntryType.SERVICE,
     )
