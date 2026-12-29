@@ -45,7 +45,6 @@ restart.
 | Disrupted now | On if anything affects the journey right now, at any time of day. |
 | Trip at risk | On only from your alert time until the end of your travel times, if the rest of the trip is affected. |
 | Trip alert | An event for notifications: `disrupted`, `worsened` or `cleared`. |
-| Planned disruption | A calendar of closures and strikes on the journey in the next 60 days, including those outside your travel times. |
 
 Knock-ons are closures elsewhere on the line that may mean fewer trains for you. They
 don't count as disruption.
@@ -105,6 +104,10 @@ look for `strike_history`. That part names your lines but not your stations or t
 rest of the file does include your journeys, so share only that part.
 
 ## Calendar apps
+
+The **Planned disruption** calendar has the closures and strikes in the next 60 days that
+affect any of your journeys, including those outside your travel times. There's one calendar
+for all of them, so each strike or closure is listed once, with the journeys it affects.
 
 Under **Configure**, turn on the iCal link and subscribe to it in your calendar app. The
 app must be able to reach your Home Assistant. With Home Assistant Cloud, remote access

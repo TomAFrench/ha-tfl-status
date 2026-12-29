@@ -135,6 +135,7 @@ class FakeTfl:
         self.planned: list[dict[str, Any]] = []
         self.lines = load("lines")
         self.stops = load("stops")
+        self.more_lines: list[dict[str, Any]] = []
         self.live_status = 200
         self.planned_status = 200
         self.apply()
@@ -144,7 +145,7 @@ class FakeTfl:
         self.mocker.clear_requests()
         api = r"https://api\.tfl\.gov\.uk/Line/"
         good = {"statusSeverity": 10, "statusSeverityDescription": "Good Service"}
-        lines = copy.deepcopy(load("live"))
+        lines = copy.deepcopy(load("live")) + self.more_lines
         for line in lines:
             line["lineStatuses"] = self.live.get(line["id"], [good])
         planned = self.planned or [{**line, "lineStatuses": [good]} for line in lines]
@@ -170,6 +171,11 @@ class FakeTfl:
             status=self.live_status,
             headers={"Retry-After": "120"},
         )
+
+    def also_live(self, line: str) -> None:
+        """Add a line that isn't in the saved live response."""
+        self.more_lines.append({"id": line, "name": line.title()})
+        self.apply()
 
     def count(self, pattern: str) -> int:
         """Return how many requests matched."""

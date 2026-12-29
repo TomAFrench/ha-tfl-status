@@ -12,7 +12,7 @@ from homeassistant.components.http import KEY_HASS, HomeAssistantView
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.util import dt as dt_util
 
-from .calendar import planned_events
+from .calendar import named_journeys, planned_events
 from .const import CONF_ICAL_TOKEN, DOMAIN
 from .coordinator import TflConfigEntry
 
@@ -47,14 +47,10 @@ class JourneyCalendarView(HomeAssistantView):
         if not feed_is_ready(entry):
             return web.Response(status=HTTPStatus.SERVICE_UNAVAILABLE)
 
-        data = entry.runtime_data
-        # Two journeys may have the same name, so fall back to telling them apart by ID.
-        journeys = {}
-        for subentry_id, journey in data.journeys.items():
-            title = entry.subentries[subentry_id].title
-            journeys[title if title not in journeys else subentry_id] = journey
+        journeys = named_journeys(entry)
+        events = planned_events(journeys, entry.runtime_data.planned.data)
         return web.Response(
-            body=to_ical(planned_events(journeys, data.planned.data)).encode(),
+            body=to_ical(events).encode(),
             content_type="text/calendar",
             charset="utf-8",
             headers={"Cache-Control": "private, max-age=3600"},

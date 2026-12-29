@@ -11,6 +11,7 @@ from freezegun.api import FrozenDateTimeFactory
 from homeassistant.components.event import DOMAIN as EVENT_DOMAIN
 from homeassistant.config_entries import ConfigEntryState, ConfigSubentry
 from homeassistant.core import CoreState, HomeAssistant, State
+from homeassistant.helpers import entity_registry as er
 from homeassistant.setup import async_setup_component
 import pytest
 from pytest_homeassistant_custom_component.common import (
@@ -20,6 +21,7 @@ from pytest_homeassistant_custom_component.common import (
 )
 
 from custom_components.tfl_status.api import TflClient
+from custom_components.tfl_status.const import DOMAIN
 from custom_components.tfl_status.diagnostics import (
     async_get_config_entry_diagnostics,
 )
@@ -127,7 +129,9 @@ async def test_planned_works_unavailable(hass: HomeAssistant, tfl, setup) -> Non
     entry = await setup(journey_subentry("Work", WEAVER_TO_WORK))
     assert entry.state is ConfigEntryState.LOADED
     assert hass.states.get("sensor.work_status").state == "good_service"
-    assert hass.states.get("calendar.work_planned_disruption").state == "unavailable"
+    assert (
+        hass.states.get("calendar.mock_title_planned_disruption").state == "unavailable"
+    )
 
 
 async def test_planned_works_are_retried(
@@ -141,7 +145,7 @@ async def test_planned_works_are_retried(
     tfl.planned_status = 200
     tfl.apply()
     await go_to(hass, freezer, f"{MONDAY}T12:10:05")
-    assert hass.states.get("calendar.work_planned_disruption").state == "off"
+    assert hass.states.get("calendar.mock_title_planned_disruption").state == "off"
     assert entry.runtime_data.planned.update_interval == timedelta(hours=6)
 
 
@@ -874,20 +878,37 @@ async def with_calendar(tfl, setup, freezer):
     )
 
 
-async def test_calendar(hass: HomeAssistant, with_calendar) -> None:
-    """Closures of the stretch are listed, with whether they matter to the trip."""
+async def listed(hass: HomeAssistant) -> list[dict[str, Any]]:
+    """Return what is in the calendar."""
+    calendar = "calendar.mock_title_planned_disruption"
     result = await hass.services.async_call(
         "calendar",
         "get_events",
         {
-            "entity_id": "calendar.work_planned_disruption",
+            "entity_id": calendar,
             "start_date_time": "2027-01-01T00:00:00Z",
             "end_date_time": "2027-03-01T00:00:00Z",
         },
         blocking=True,
         return_response=True,
     )
-    events = result["calendar.work_planned_disruption"]["events"]
+    return result[calendar]["events"]
+
+
+async def test_calendar(hass: HomeAssistant, with_calendar) -> None:
+    """Closures of the stretch are listed, with whether they matter to the trip."""
+    result = await hass.services.async_call(
+        "calendar",
+        "get_events",
+        {
+            "entity_id": "calendar.mock_title_planned_disruption",
+            "start_date_time": "2027-01-01T00:00:00Z",
+            "end_date_time": "2027-03-01T00:00:00Z",
+        },
+        blocking=True,
+        return_response=True,
+    )
+    events = result["calendar.mock_title_planned_disruption"]["events"]
     assert [(e["start"][:16], e["summary"]) for e in events] == [
         ("2027-01-03T04:30", "Weaver: Part Closure"),
         ("2027-01-05T22:45", "Weaver: Part Closure"),
@@ -901,16 +922,43 @@ async def test_calendar(hass: HomeAssistant, with_calendar) -> None:
         ("2027-02-23T12:00", "Central: Strike"),
     ]
     assert events[1]["description"].startswith("Outside your usual travel times")
-    assert events[6]["description"].startswith("During your travel times: Work")
-    state = hass.states.get("calendar.work_planned_disruption")
+    state = hass.states.get("calendar.mock_title_planned_disruption")
     assert state.attributes["message"] == "Weaver: Part Closure"
+
+
+async def test_strike_calendar(
+    hass: HomeAssistant, tfl, setup, freezer, hass_client_no_auth
+) -> None:
+    """A strike is listed once, though it's on two lines and two journeys."""
+    freezer.move_to("2026-12-29T18:30:00+00:00")
+    (central,) = [line for line in load("planned") if line["id"] == "central"]
+    northern = {**central, "id": "northern", "name": "Northern"}
+    tfl.planned = [central, northern]
+    tfl.apply()
+    tfl.also_live("northern")
+    to_bank = ("northern", "940GZZLUCTN", "940GZZLUBNK")
+    await setup(
+        journey_subentry("Work", to_bank, CENTRAL_TO_WORK),
+        journey_subentry("Home", CENTRAL_TO_WORK, start="16:30:00", end="19:00:00"),
+        options={"ical_token": "s3cret"},
+    )
+    events = await listed(hass)
+    assert [(e["start"][:16], e["end"][:16], e["summary"]) for e in events] == [
+        ("2027-02-17T12:00", "2027-02-18T11:59", "Central, Northern: Strike"),
+        ("2027-02-23T12:00", "2027-02-24T11:59", "Central, Northern: Strike"),
+    ]
+    assert events[0]["description"].startswith("During your travel times: Work, Home")
+    assert events[0]["description"].count("TUBE STRIKE") == 1
+    client = await hass_client_no_auth()
+    response = await client.get("/api/tfl_status/s3cret/journeys.ics")
+    assert (await response.text()).count(": Strike") == 2
 
 
 async def test_calendar_range_and_current_event(
     hass: HomeAssistant, with_calendar, freezer
 ) -> None:
     """Only events in the range are returned, and one under way is the current one."""
-    calendar = "calendar.work_planned_disruption"
+    calendar = "calendar.mock_title_planned_disruption"
     result = await hass.services.async_call(
         "calendar",
         "get_events",
@@ -942,7 +990,7 @@ async def test_calendar_when_the_clocks_go_back(
     await setup(
         journey_subentry("Work", WEAVER_TO_WORK), options={"ical_token": "s3cret"}
     )
-    state = hass.states.get("calendar.work_planned_disruption")
+    state = hass.states.get("calendar.mock_title_planned_disruption")
     assert state.attributes["message"] == "Weaver: Severity 5"
     client = await hass_client_no_auth()
     response = await client.get("/api/tfl_status/s3cret/journeys.ics")
@@ -958,6 +1006,28 @@ async def test_ical_feed_while_unloaded(
     await hass.config_entries.async_unload(with_calendar.entry_id)
     response = await client.get("/api/tfl_status/s3cret/journeys.ics")
     assert response.status == 503
+
+
+async def test_journeys_of_one_name(hass: HomeAssistant, tfl, setup, freezer) -> None:
+    """They're numbered, without using a name that another journey has."""
+    freezer.move_to("2026-12-29T18:30:00+00:00")
+    tfl.planned = load("planned")
+    tfl.apply()
+    names = ("Work", "Work", "Work (2)", "Work")
+    await setup(*(journey_subentry(name, EDMONTON_TO_WORK) for name in names))
+    events = await listed(hass)
+    assert "Affects: Work, Work (3), Work (2), Work (4)\n" in events[0]["description"]
+
+
+async def test_old_calendars_are_removed(hass: HomeAssistant, setup) -> None:
+    """Journeys used to have a calendar each."""
+    registry = er.async_get(hass)
+    old = registry.async_get_or_create("calendar", DOMAIN, "there_planned").entity_id
+    other = registry.async_get_or_create("calendar", "other", "there_planned").entity_id
+    await setup({**journey_subentry("Work", WEAVER_TO_WORK), "subentry_id": "there"})
+    assert registry.async_get(old) is None
+    assert registry.async_get(other)
+    assert hass.states.get("calendar.mock_title_planned_disruption")
 
 
 async def test_ical_feed_with_two_journeys_of_one_name(

@@ -7,20 +7,18 @@ from datetime import datetime
 
 from homeassistant.components.event import EventEntity
 from homeassistant.core import CoreState, HomeAssistant, callback
-from homeassistant.helpers.device_registry import DeviceEntryType, DeviceInfo
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.start import async_at_started
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 from homeassistant.util import dt as dt_util
 
-from .const import DOMAIN
 from .coordinator import (
     LiveCoordinator,
     PlannedCoordinator,
     TflConfigEntry,
     TflCoordinator,
 )
-from .entity import ATTRIBUTION, JourneyEntity
+from .entity import ATTRIBUTION, JourneyEntity, integration_device_info
 from .models import LONDON, Level
 
 PARALLEL_UPDATES = 0
@@ -143,12 +141,7 @@ class StrikeEvent(NewsEvent[PlannedCoordinator]):
         """Belong to the integration rather than to a journey."""
         super().__init__(coordinator)
         self._attr_unique_id = f"{entry.entry_id}_strike"
-        self._attr_device_info = DeviceInfo(
-            identifiers={(DOMAIN, entry.entry_id)},
-            name=entry.title,
-            manufacturer="Transport for London",
-            entry_type=DeviceEntryType.SERVICE,
-        )
+        self._attr_device_info = integration_device_info(entry)
         self._missing: list[dict[str, str]] = []
 
     def _strikes(self, now: datetime) -> list[dict[str, str]]:
