@@ -54,7 +54,7 @@ from .const import (
     SUBENTRY_JOURNEY,
     WEEKDAYS,
 )
-from .ical import FEED_PATH
+from .ical import FEED_PATH, feed_is_ready
 from .models import Leg
 from .network import Network, NoDirectTrainError
 
@@ -149,6 +149,7 @@ class TflOptionsFlow(OptionsFlow):
                 base = "http://YOUR-HOME-ASSISTANT:8123"
         return self.async_show_form(
             step_id=step,
+            errors={} if feed_is_ready(self.config_entry) else {"base": "not_ready"},
             description_placeholders={"url": base + FEED_PATH.format(token=token)},
         )
 

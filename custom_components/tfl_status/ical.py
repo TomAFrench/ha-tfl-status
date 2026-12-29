@@ -14,8 +14,17 @@ from homeassistant.util import dt as dt_util
 
 from .calendar import planned_events
 from .const import CONF_ICAL_TOKEN, DOMAIN
+from .coordinator import TflConfigEntry
 
 FEED_PATH = "/api/tfl_status/{token}/journeys.ics"
+
+
+def feed_is_ready(entry: TflConfigEntry) -> bool:
+    """Return whether there is anything to serve yet."""
+    return (
+        entry.state is ConfigEntryState.LOADED
+        and entry.runtime_data.planned.data is not None
+    )
 
 
 class JourneyCalendarView(HomeAssistantView):
@@ -35,10 +44,7 @@ class JourneyCalendarView(HomeAssistantView):
             return web.Response(status=HTTPStatus.NOT_FOUND)
 
         # An error makes apps keep what they have. An empty calendar would clear it.
-        if (
-            entry.state is not ConfigEntryState.LOADED
-            or entry.runtime_data.planned.data is None
-        ):
+        if not feed_is_ready(entry):
             return web.Response(status=HTTPStatus.SERVICE_UNAVAILABLE)
 
         data = entry.runtime_data
