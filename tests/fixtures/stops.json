@@ -1,0 +1,915 @@
+{
+ "central": [
+  {
+   "id": "940GZZLUBKE",
+   "stationNaptan": "940GZZLUBKE",
+   "commonName": "Barkingside Underground Station",
+   "lat": 51.585689,
+   "lon": 0.088585
+  },
+  {
+   "id": "940GZZLUBKH",
+   "stationNaptan": "940GZZLUBKH",
+   "commonName": "Buckhurst Hill Underground Station",
+   "lat": 51.626605,
+   "lon": 0.046757
+  },
+  {
+   "id": "940GZZLUBLG",
+   "stationNaptan": "940GZZLUBLG",
+   "commonName": "Bethnal Green Underground Station",
+   "lat": 51.527222,
+   "lon": -0.055506
+  },
+  {
+   "id": "940GZZLUBND",
+   "stationNaptan": "940GZZLUBND",
+   "hubNaptanCode": "HUBBDS",
+   "commonName": "Bond Street Underground Station",
+   "lat": 51.514304,
+   "lon": -0.149723
+  },
+  {
+   "id": "940GZZLUBNK",
+   "stationNaptan": "940GZZLUBNK",
+   "hubNaptanCode": "HUBBAN",
+   "commonName": "Bank Underground Station",
+   "lat": 51.513356,
+   "lon": -0.088899
+  },
+  {
+   "id": "940GZZLUCHL",
+   "stationNaptan": "940GZZLUCHL",
+   "commonName": "Chancery Lane Underground Station",
+   "lat": 51.518247,
+   "lon": -0.111583
+  },
+  {
+   "id": "940GZZLUCWL",
+   "stationNaptan": "940GZZLUCWL",
+   "commonName": "Chigwell Underground Station",
+   "lat": 51.617916,
+   "lon": 0.075041
+  },
+  {
+   "id": "940GZZLUDBN",
+   "stationNaptan": "940GZZLUDBN",
+   "commonName": "Debden Underground Station",
+   "lat": 51.645386,
+   "lon": 0.083782
+  },
+  {
+   "id": "940GZZLUEAN",
+   "stationNaptan": "940GZZLUEAN",
+   "commonName": "East Acton Underground Station",
+   "lat": 51.516612,
+   "lon": -0.247248
+  },
+  {
+   "id": "940GZZLUEBY",
+   "stationNaptan": "940GZZLUEBY",
+   "hubNaptanCode": "HUBEAL",
+   "commonName": "Ealing Broadway Underground Station",
+   "lat": 51.515017,
+   "lon": -0.301457
+  },
+  {
+   "id": "940GZZLUEPG",
+   "stationNaptan": "940GZZLUEPG",
+   "commonName": "Epping Underground Station",
+   "lat": 51.69368,
+   "lon": 0.113767
+  },
+  {
+   "id": "940GZZLUFLP",
+   "stationNaptan": "940GZZLUFLP",
+   "commonName": "Fairlop Underground Station",
+   "lat": 51.595618,
+   "lon": 0.091004
+  },
+  {
+   "id": "940GZZLUGFD",
+   "stationNaptan": "940GZZLUGFD",
+   "hubNaptanCode": "HUBGFD",
+   "commonName": "Greenford Underground Station",
+   "lat": 51.542424,
+   "lon": -0.34605
+  },
+  {
+   "id": "940GZZLUGGH",
+   "stationNaptan": "940GZZLUGGH",
+   "commonName": "Grange Hill Underground Station",
+   "lat": 51.613378,
+   "lon": 0.092066
+  },
+  {
+   "id": "940GZZLUGTH",
+   "stationNaptan": "940GZZLUGTH",
+   "commonName": "Gants Hill Underground Station",
+   "lat": 51.576544,
+   "lon": 0.066185
+  },
+  {
+   "id": "940GZZLUHBN",
+   "stationNaptan": "940GZZLUHBN",
+   "commonName": "Holborn Underground Station",
+   "lat": 51.51758,
+   "lon": -0.120475
+  },
+  {
+   "id": "940GZZLUHGR",
+   "stationNaptan": "940GZZLUHGR",
+   "commonName": "Hanger Lane Underground Station",
+   "lat": 51.530177,
+   "lon": -0.292704
+  },
+  {
+   "id": "940GZZLUHLT",
+   "stationNaptan": "940GZZLUHLT",
+   "commonName": "Hainault Underground Station",
+   "lat": 51.603659,
+   "lon": 0.093482
+  },
+  {
+   "id": "940GZZLUHPK",
+   "stationNaptan": "940GZZLUHPK",
+   "commonName": "Holland Park Underground Station",
+   "lat": 51.507143,
+   "lon": -0.205679
+  },
+  {
+   "id": "940GZZLULGN",
+   "stationNaptan": "940GZZLULGN",
+   "commonName": "Loughton Underground Station",
+   "lat": 51.641443,
+   "lon": 0.055476
+  },
+  {
+   "id": "940GZZLULGT",
+   "stationNaptan": "940GZZLULGT",
+   "commonName": "Lancaster Gate Underground Station",
+   "lat": 51.511723,
+   "lon": -0.175494
+  },
+  {
+   "id": "940GZZLULVT",
+   "stationNaptan": "940GZZLULVT",
+   "hubNaptanCode": "HUBLST",
+   "commonName": "Liverpool Street Underground Station",
+   "lat": 51.517372,
+   "lon": -0.083182
+  },
+  {
+   "id": "940GZZLULYN",
+   "stationNaptan": "940GZZLULYN",
+   "commonName": "Leyton Underground Station",
+   "lat": 51.556589,
+   "lon": -0.005523
+  },
+  {
+   "id": "940GZZLULYS",
+   "stationNaptan": "940GZZLULYS",
+   "commonName": "Leytonstone Underground Station",
+   "lat": 51.568324,
+   "lon": 0.008194
+  },
+  {
+   "id": "940GZZLUMBA",
+   "stationNaptan": "940GZZLUMBA",
+   "commonName": "Marble Arch Underground Station",
+   "lat": 51.513424,
+   "lon": -0.158953
+  },
+  {
+   "id": "940GZZLUMED",
+   "stationNaptan": "940GZZLUMED",
+   "commonName": "Mile End Underground Station",
+   "lat": 51.525122,
+   "lon": -0.03364
+  },
+  {
+   "id": "940GZZLUNAN",
+   "stationNaptan": "940GZZLUNAN",
+   "commonName": "North Acton Underground Station",
+   "lat": 51.523524,
+   "lon": -0.259755
+  },
+  {
+   "id": "940GZZLUNBP",
+   "stationNaptan": "940GZZLUNBP",
+   "commonName": "Newbury Park Underground Station",
+   "lat": 51.575726,
+   "lon": 0.090004
+  },
+  {
+   "id": "940GZZLUNHG",
+   "stationNaptan": "940GZZLUNHG",
+   "commonName": "Notting Hill Gate Underground Station",
+   "lat": 51.509128,
+   "lon": -0.196104
+  },
+  {
+   "id": "940GZZLUNHT",
+   "stationNaptan": "940GZZLUNHT",
+   "commonName": "Northolt Underground Station",
+   "lat": 51.548236,
+   "lon": -0.368699
+  },
+  {
+   "id": "940GZZLUOXC",
+   "stationNaptan": "940GZZLUOXC",
+   "commonName": "Oxford Circus Underground Station",
+   "lat": 51.515224,
+   "lon": -0.141903
+  },
+  {
+   "id": "940GZZLUPVL",
+   "stationNaptan": "940GZZLUPVL",
+   "commonName": "Perivale Underground Station",
+   "lat": 51.536717,
+   "lon": -0.323446
+  },
+  {
+   "id": "940GZZLUQWY",
+   "stationNaptan": "940GZZLUQWY",
+   "commonName": "Queensway Underground Station",
+   "lat": 51.510312,
+   "lon": -0.187152
+  },
+  {
+   "id": "940GZZLURBG",
+   "stationNaptan": "940GZZLURBG",
+   "commonName": "Redbridge Underground Station",
+   "lat": 51.576243,
+   "lon": 0.04536
+  },
+  {
+   "id": "940GZZLURSG",
+   "stationNaptan": "940GZZLURSG",
+   "commonName": "Ruislip Gardens Underground Station",
+   "lat": 51.560736,
+   "lon": -0.41071
+  },
+  {
+   "id": "940GZZLURVY",
+   "stationNaptan": "940GZZLURVY",
+   "commonName": "Roding Valley Underground Station",
+   "lat": 51.617199,
+   "lon": 0.043647
+  },
+  {
+   "id": "940GZZLUSBC",
+   "stationNaptan": "940GZZLUSBC",
+   "hubNaptanCode": "HUBSPB",
+   "commonName": "Shepherd's Bush (Central) Underground Station",
+   "lat": 51.504376,
+   "lon": -0.218813
+  },
+  {
+   "id": "940GZZLUSNB",
+   "stationNaptan": "940GZZLUSNB",
+   "commonName": "Snaresbrook Underground Station",
+   "lat": 51.580678,
+   "lon": 0.02144
+  },
+  {
+   "id": "940GZZLUSPU",
+   "stationNaptan": "940GZZLUSPU",
+   "commonName": "St. Paul's Underground Station",
+   "lat": 51.514936,
+   "lon": -0.097567
+  },
+  {
+   "id": "940GZZLUSRP",
+   "stationNaptan": "940GZZLUSRP",
+   "hubNaptanCode": "HUBSRU",
+   "commonName": "South Ruislip Underground Station",
+   "lat": 51.556853,
+   "lon": -0.398915
+  },
+  {
+   "id": "940GZZLUSTD",
+   "stationNaptan": "940GZZLUSTD",
+   "hubNaptanCode": "HUBSRA",
+   "commonName": "Stratford Underground Station",
+   "lat": 51.541806,
+   "lon": -0.003458
+  },
+  {
+   "id": "940GZZLUSWF",
+   "stationNaptan": "940GZZLUSWF",
+   "commonName": "South Woodford Underground Station",
+   "lat": 51.591907,
+   "lon": 0.027338
+  },
+  {
+   "id": "940GZZLUTCR",
+   "stationNaptan": "940GZZLUTCR",
+   "hubNaptanCode": "HUBTCR",
+   "commonName": "Tottenham Court Road Underground Station",
+   "lat": 51.516426,
+   "lon": -0.13041
+  },
+  {
+   "id": "940GZZLUTHB",
+   "stationNaptan": "940GZZLUTHB",
+   "commonName": "Theydon Bois Underground Station",
+   "lat": 51.671759,
+   "lon": 0.103085
+  },
+  {
+   "id": "940GZZLUWCY",
+   "stationNaptan": "940GZZLUWCY",
+   "commonName": "White City Underground Station",
+   "lat": 51.511959,
+   "lon": -0.224297
+  },
+  {
+   "id": "940GZZLUWOF",
+   "stationNaptan": "940GZZLUWOF",
+   "commonName": "Woodford Underground Station",
+   "lat": 51.606899,
+   "lon": 0.03397
+  },
+  {
+   "id": "940GZZLUWRP",
+   "stationNaptan": "940GZZLUWRP",
+   "hubNaptanCode": "HUBWRU",
+   "commonName": "West Ruislip Underground Station",
+   "lat": 51.569688,
+   "lon": -0.437886
+  },
+  {
+   "id": "940GZZLUWSD",
+   "stationNaptan": "940GZZLUWSD",
+   "commonName": "Wanstead Underground Station",
+   "lat": 51.575501,
+   "lon": 0.028527
+  },
+  {
+   "id": "940GZZLUWTA",
+   "stationNaptan": "940GZZLUWTA",
+   "commonName": "West Acton Underground Station",
+   "lat": 51.518001,
+   "lon": -0.28098
+  }
+ ],
+ "northern": [
+  {
+   "id": "940GZZBPSUST",
+   "stationNaptan": "940GZZBPSUST",
+   "commonName": "Battersea Power Station Underground Station",
+   "lat": 51.479932,
+   "lon": -0.142142
+  },
+  {
+   "id": "940GZZLUACY",
+   "stationNaptan": "940GZZLUACY",
+   "commonName": "Archway Underground Station",
+   "lat": 51.565478,
+   "lon": -0.134819
+  },
+  {
+   "id": "940GZZLUAGL",
+   "stationNaptan": "940GZZLUAGL",
+   "commonName": "Angel Underground Station",
+   "lat": 51.532624,
+   "lon": -0.105898
+  },
+  {
+   "id": "940GZZLUBLM",
+   "stationNaptan": "940GZZLUBLM",
+   "hubNaptanCode": "HUBBAL",
+   "commonName": "Balham Underground Station",
+   "lat": 51.443288,
+   "lon": -0.152997
+  },
+  {
+   "id": "940GZZLUBNK",
+   "stationNaptan": "940GZZLUBNK",
+   "hubNaptanCode": "HUBBAN",
+   "commonName": "Bank Underground Station",
+   "lat": 51.513356,
+   "lon": -0.088899
+  },
+  {
+   "id": "940GZZLUBOR",
+   "stationNaptan": "940GZZLUBOR",
+   "commonName": "Borough Underground Station",
+   "lat": 51.501199,
+   "lon": -0.09337
+  },
+  {
+   "id": "940GZZLUBTK",
+   "stationNaptan": "940GZZLUBTK",
+   "commonName": "Burnt Oak Underground Station",
+   "lat": 51.602774,
+   "lon": -0.264048
+  },
+  {
+   "id": "940GZZLUBTX",
+   "stationNaptan": "940GZZLUBTX",
+   "commonName": "Brent Cross Underground Station",
+   "lat": 51.57665,
+   "lon": -0.213622
+  },
+  {
+   "id": "940GZZLUBZP",
+   "stationNaptan": "940GZZLUBZP",
+   "commonName": "Belsize Park Underground Station",
+   "lat": 51.550311,
+   "lon": -0.164648
+  },
+  {
+   "id": "940GZZLUCFM",
+   "stationNaptan": "940GZZLUCFM",
+   "commonName": "Chalk Farm Underground Station",
+   "lat": 51.544118,
+   "lon": -0.153388
+  },
+  {
+   "id": "940GZZLUCHX",
+   "stationNaptan": "940GZZLUCHX",
+   "hubNaptanCode": "HUBCHX",
+   "commonName": "Charing Cross Underground Station",
+   "lat": 51.50741,
+   "lon": -0.127277
+  },
+  {
+   "id": "940GZZLUCND",
+   "stationNaptan": "940GZZLUCND",
+   "commonName": "Colindale Underground Station",
+   "lat": 51.595424,
+   "lon": -0.249919
+  },
+  {
+   "id": "940GZZLUCPC",
+   "stationNaptan": "940GZZLUCPC",
+   "commonName": "Clapham Common Underground Station",
+   "lat": 51.461742,
+   "lon": -0.138317
+  },
+  {
+   "id": "940GZZLUCPN",
+   "stationNaptan": "940GZZLUCPN",
+   "commonName": "Clapham North Underground Station",
+   "lat": 51.465135,
+   "lon": -0.130016
+  },
+  {
+   "id": "940GZZLUCPS",
+   "stationNaptan": "940GZZLUCPS",
+   "commonName": "Clapham South Underground Station",
+   "lat": 51.452654,
+   "lon": -0.147582
+  },
+  {
+   "id": "940GZZLUCSD",
+   "stationNaptan": "940GZZLUCSD",
+   "commonName": "Colliers Wood Underground Station",
+   "lat": 51.41816,
+   "lon": -0.178086
+  },
+  {
+   "id": "940GZZLUCTN",
+   "stationNaptan": "940GZZLUCTN",
+   "commonName": "Camden Town Underground Station",
+   "lat": 51.539292,
+   "lon": -0.14274
+  },
+  {
+   "id": "940GZZLUEAC",
+   "stationNaptan": "940GZZLUEAC",
+   "hubNaptanCode": "HUBEPH",
+   "commonName": "Elephant & Castle Underground Station",
+   "lat": 51.494536,
+   "lon": -0.100606
+  },
+  {
+   "id": "940GZZLUEFY",
+   "stationNaptan": "940GZZLUEFY",
+   "commonName": "East Finchley Underground Station",
+   "lat": 51.587131,
+   "lon": -0.165012
+  },
+  {
+   "id": "940GZZLUEGW",
+   "stationNaptan": "940GZZLUEGW",
+   "commonName": "Edgware Underground Station",
+   "lat": 51.613653,
+   "lon": -0.274928
+  },
+  {
+   "id": "940GZZLUEMB",
+   "stationNaptan": "940GZZLUEMB",
+   "commonName": "Embankment Underground Station",
+   "lat": 51.507058,
+   "lon": -0.122666
+  },
+  {
+   "id": "940GZZLUEUS",
+   "stationNaptan": "940GZZLUEUS",
+   "hubNaptanCode": "HUBEUS",
+   "commonName": "Euston Underground Station",
+   "lat": 51.528089,
+   "lon": -0.132066
+  },
+  {
+   "id": "940GZZLUFYC",
+   "stationNaptan": "940GZZLUFYC",
+   "commonName": "Finchley Central Underground Station",
+   "lat": 51.600921,
+   "lon": -0.192527
+  },
+  {
+   "id": "940GZZLUGDG",
+   "stationNaptan": "940GZZLUGDG",
+   "commonName": "Goodge Street Underground Station",
+   "lat": 51.520599,
+   "lon": -0.134361
+  },
+  {
+   "id": "940GZZLUGGN",
+   "stationNaptan": "940GZZLUGGN",
+   "commonName": "Golders Green Underground Station",
+   "lat": 51.572259,
+   "lon": -0.194039
+  },
+  {
+   "id": "940GZZLUHBT",
+   "stationNaptan": "940GZZLUHBT",
+   "commonName": "High Barnet Underground Station",
+   "lat": 51.650541,
+   "lon": -0.194298
+  },
+  {
+   "id": "940GZZLUHCL",
+   "stationNaptan": "940GZZLUHCL",
+   "commonName": "Hendon Central Underground Station",
+   "lat": 51.583301,
+   "lon": -0.226424
+  },
+  {
+   "id": "940GZZLUHGT",
+   "stationNaptan": "940GZZLUHGT",
+   "commonName": "Highgate Underground Station",
+   "lat": 51.577532,
+   "lon": -0.145857
+  },
+  {
+   "id": "940GZZLUHTD",
+   "stationNaptan": "940GZZLUHTD",
+   "commonName": "Hampstead Underground Station",
+   "lat": 51.556239,
+   "lon": -0.177464
+  },
+  {
+   "id": "940GZZLUKNG",
+   "stationNaptan": "940GZZLUKNG",
+   "commonName": "Kennington Underground Station",
+   "lat": 51.488337,
+   "lon": -0.105963
+  },
+  {
+   "id": "940GZZLUKSH",
+   "stationNaptan": "940GZZLUKSH",
+   "hubNaptanCode": "HUBKTN",
+   "commonName": "Kentish Town Underground Station",
+   "lat": 51.550312,
+   "lon": -0.140733
+  },
+  {
+   "id": "940GZZLUKSX",
+   "stationNaptan": "940GZZLUKSX",
+   "hubNaptanCode": "HUBKGX",
+   "commonName": "King's Cross St. Pancras Underground Station",
+   "lat": 51.530663,
+   "lon": -0.123194
+  },
+  {
+   "id": "940GZZLULNB",
+   "stationNaptan": "940GZZLULNB",
+   "hubNaptanCode": "HUBLBG",
+   "commonName": "London Bridge Underground Station",
+   "lat": 51.505721,
+   "lon": -0.088873
+  },
+  {
+   "id": "940GZZLULSQ",
+   "stationNaptan": "940GZZLULSQ",
+   "commonName": "Leicester Square Underground Station",
+   "lat": 51.511386,
+   "lon": -0.128426
+  },
+  {
+   "id": "940GZZLUMDN",
+   "stationNaptan": "940GZZLUMDN",
+   "commonName": "Morden Underground Station",
+   "lat": 51.402142,
+   "lon": -0.194839
+  },
+  {
+   "id": "940GZZLUMGT",
+   "stationNaptan": "940GZZLUMGT",
+   "hubNaptanCode": "HUBZMG",
+   "commonName": "Moorgate Underground Station",
+   "lat": 51.518176,
+   "lon": -0.088322
+  },
+  {
+   "id": "940GZZLUMHL",
+   "stationNaptan": "940GZZLUMHL",
+   "commonName": "Mill Hill East Underground Station",
+   "lat": 51.608229,
+   "lon": -0.209986
+  },
+  {
+   "id": "940GZZLUMTC",
+   "stationNaptan": "940GZZLUMTC",
+   "commonName": "Mornington Crescent Underground Station",
+   "lat": 51.534679,
+   "lon": -0.138789
+  },
+  {
+   "id": "940GZZLUODS",
+   "stationNaptan": "940GZZLUODS",
+   "hubNaptanCode": "HUBOLD",
+   "commonName": "Old Street Underground Station",
+   "lat": 51.525864,
+   "lon": -0.08777
+  },
+  {
+   "id": "940GZZLUOVL",
+   "stationNaptan": "940GZZLUOVL",
+   "commonName": "Oval Underground Station",
+   "lat": 51.48185,
+   "lon": -0.112439
+  },
+  {
+   "id": "940GZZLUSKW",
+   "stationNaptan": "940GZZLUSKW",
+   "commonName": "Stockwell Underground Station",
+   "lat": 51.472184,
+   "lon": -0.122644
+  },
+  {
+   "id": "940GZZLUSWN",
+   "stationNaptan": "940GZZLUSWN",
+   "commonName": "South Wimbledon Underground Station",
+   "lat": 51.415309,
+   "lon": -0.192005
+  },
+  {
+   "id": "940GZZLUTAW",
+   "stationNaptan": "940GZZLUTAW",
+   "commonName": "Totteridge & Whetstone Underground Station",
+   "lat": 51.630597,
+   "lon": -0.17921
+  },
+  {
+   "id": "940GZZLUTBC",
+   "stationNaptan": "940GZZLUTBC",
+   "commonName": "Tooting Bec Underground Station",
+   "lat": 51.435678,
+   "lon": -0.159736
+  },
+  {
+   "id": "940GZZLUTBY",
+   "stationNaptan": "940GZZLUTBY",
+   "commonName": "Tooting Broadway Underground Station",
+   "lat": 51.42763,
+   "lon": -0.168374
+  },
+  {
+   "id": "940GZZLUTCR",
+   "stationNaptan": "940GZZLUTCR",
+   "hubNaptanCode": "HUBTCR",
+   "commonName": "Tottenham Court Road Underground Station",
+   "lat": 51.516426,
+   "lon": -0.13041
+  },
+  {
+   "id": "940GZZLUTFP",
+   "stationNaptan": "940GZZLUTFP",
+   "commonName": "Tufnell Park Underground Station",
+   "lat": 51.556822,
+   "lon": -0.138433
+  },
+  {
+   "id": "940GZZLUWFN",
+   "stationNaptan": "940GZZLUWFN",
+   "commonName": "West Finchley Underground Station",
+   "lat": 51.609426,
+   "lon": -0.188362
+  },
+  {
+   "id": "940GZZLUWLO",
+   "stationNaptan": "940GZZLUWLO",
+   "hubNaptanCode": "HUBWAT",
+   "commonName": "Waterloo Underground Station",
+   "lat": 51.503299,
+   "lon": -0.11478
+  },
+  {
+   "id": "940GZZLUWOP",
+   "stationNaptan": "940GZZLUWOP",
+   "commonName": "Woodside Park Underground Station",
+   "lat": 51.618014,
+   "lon": -0.18542
+  },
+  {
+   "id": "940GZZLUWRR",
+   "stationNaptan": "940GZZLUWRR",
+   "commonName": "Warren Street Underground Station",
+   "lat": 51.524951,
+   "lon": -0.138321
+  },
+  {
+   "id": "940GZZNEUGST",
+   "stationNaptan": "940GZZNEUGST",
+   "commonName": "Nine Elms Underground Station",
+   "lat": 51.479912,
+   "lon": -0.128476
+  }
+ ],
+ "weaver": [
+  {
+   "id": "910GBHILLPK",
+   "stationNaptan": "910GBHILLPK",
+   "commonName": "Bush Hill Park Rail Station",
+   "lat": 51.641519,
+   "lon": -0.069221
+  },
+  {
+   "id": "910GBRUCGRV",
+   "stationNaptan": "910GBRUCGRV",
+   "commonName": "Bruce Grove Rail Station",
+   "lat": 51.593959,
+   "lon": -0.069867
+  },
+  {
+   "id": "910GBTHNLGR",
+   "stationNaptan": "910GBTHNLGR",
+   "commonName": "Bethnal Green Rail Station",
+   "lat": 51.523917,
+   "lon": -0.059568
+  },
+  {
+   "id": "910GCAMHTH",
+   "stationNaptan": "910GCAMHTH",
+   "commonName": "Cambridge Heath (London) Rail Station",
+   "lat": 51.531973,
+   "lon": -0.057279
+  },
+  {
+   "id": "910GCHESHNT",
+   "stationNaptan": "910GCHESHNT",
+   "commonName": "Cheshunt Rail Station",
+   "lat": 51.702876,
+   "lon": -0.02396
+  },
+  {
+   "id": "910GCHINGFD",
+   "stationNaptan": "910GCHINGFD",
+   "commonName": "Chingford Rail Station",
+   "lat": 51.633087,
+   "lon": 0.009897
+  },
+  {
+   "id": "910GCLAPTON",
+   "stationNaptan": "910GCLAPTON",
+   "commonName": "Clapton Rail Station",
+   "lat": 51.561644,
+   "lon": -0.057025
+  },
+  {
+   "id": "910GEDMNGRN",
+   "stationNaptan": "910GEDMNGRN",
+   "commonName": "Edmonton Green Rail Station",
+   "lat": 51.624929,
+   "lon": -0.061112
+  },
+  {
+   "id": "910GENFLDTN",
+   "stationNaptan": "910GENFLDTN",
+   "commonName": "Enfield Town Rail Station",
+   "lat": 51.652026,
+   "lon": -0.079328
+  },
+  {
+   "id": "910GHAKNYNM",
+   "stationNaptan": "910GHAKNYNM",
+   "commonName": "Hackney Downs Rail Station",
+   "lat": 51.548757,
+   "lon": -0.060819
+  },
+  {
+   "id": "910GHGHMSPK",
+   "stationNaptan": "910GHGHMSPK",
+   "commonName": "Highams Park Rail Station",
+   "lat": 51.60835,
+   "lon": -0.000222
+  },
+  {
+   "id": "910GLIVST",
+   "stationNaptan": "910GLIVST",
+   "hubNaptanCode": "HUBLST",
+   "commonName": "London Liverpool Street Rail Station",
+   "lat": 51.517991,
+   "lon": -0.081426
+  },
+  {
+   "id": "910GLONFLDS",
+   "stationNaptan": "910GLONFLDS",
+   "commonName": "London Fields Rail Station",
+   "lat": 51.541153,
+   "lon": -0.057753
+  },
+  {
+   "id": "910GRCTRYRD",
+   "stationNaptan": "910GRCTRYRD",
+   "commonName": "Rectory Road Rail Station",
+   "lat": 51.558502,
+   "lon": -0.068267
+  },
+  {
+   "id": "910GSBURY",
+   "stationNaptan": "910GSBURY",
+   "commonName": "Southbury Rail Station",
+   "lat": 51.648705,
+   "lon": -0.052437
+  },
+  {
+   "id": "910GSEVNSIS",
+   "stationNaptan": "910GSEVNSIS",
+   "hubNaptanCode": "HUBSVS",
+   "commonName": "Seven Sisters Rail Station",
+   "lat": 51.582268,
+   "lon": -0.07527
+  },
+  {
+   "id": "910GSIVRST",
+   "stationNaptan": "910GSIVRST",
+   "commonName": "Silver Street Rail Station",
+   "lat": 51.614688,
+   "lon": -0.06724
+  },
+  {
+   "id": "910GSTJMSST",
+   "stationNaptan": "910GSTJMSST",
+   "commonName": "St James Street (London) Rail Station",
+   "lat": 51.580981,
+   "lon": -0.032918
+  },
+  {
+   "id": "910GSTKNWNG",
+   "stationNaptan": "910GSTKNWNG",
+   "commonName": "Stoke Newington Rail Station",
+   "lat": 51.565233,
+   "lon": -0.072887
+  },
+  {
+   "id": "910GSTMFDHL",
+   "stationNaptan": "910GSTMFDHL",
+   "commonName": "Stamford Hill Rail Station",
+   "lat": 51.574467,
+   "lon": -0.076682
+  },
+  {
+   "id": "910GTHBLDSG",
+   "stationNaptan": "910GTHBLDSG",
+   "commonName": "Theobalds Grove Rail Station",
+   "lat": 51.692457,
+   "lon": -0.034831
+  },
+  {
+   "id": "910GTURKYST",
+   "stationNaptan": "910GTURKYST",
+   "commonName": "Turkey Street Rail Station",
+   "lat": 51.672628,
+   "lon": -0.047217
+  },
+  {
+   "id": "910GWDST",
+   "stationNaptan": "910GWDST",
+   "commonName": "Wood Street Rail Station",
+   "lat": 51.58658,
+   "lon": -0.002405
+  },
+  {
+   "id": "910GWHHRTLA",
+   "stationNaptan": "910GWHHRTLA",
+   "commonName": "White Hart Lane Rail Station",
+   "lat": 51.605037,
+   "lon": -0.070914
+  },
+  {
+   "id": "910GWLTWCEN",
+   "stationNaptan": "910GWLTWCEN",
+   "hubNaptanCode": "HUBWHC",
+   "commonName": "Walthamstow Central Rail Station",
+   "lat": 51.582919,
+   "lon": -0.019815
+  }
+ ]
+}

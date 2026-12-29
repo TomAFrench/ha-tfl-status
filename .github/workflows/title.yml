@@ -1,0 +1,21 @@
+name: Pull request title
+
+# Squash merging makes the title the commit on main, and release-please works out the
+# version from that. This is apart from the other checks so that editing the title runs
+# it again without running the tests.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  conventional:
+    name: Conventional title
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: amannn/action-semantic-pull-request@b0fd9c20aede61f407aa35cbbc880859a51ceac5 # v6.1.5
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

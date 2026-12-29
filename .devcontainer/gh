@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Run gh with a token from the host, fetched each time so that it is never stored
+# in the container. VS Code forwards git's credential requests to the host, so this
+# only works while it is connected. To set up the host, log gh in and let git use it:
+#   gh auth login
+#   sudo git config --system credential.https://github.com.helper '!gh auth git-credential'
+# Not "gh auth setup-git": that changes ~/.gitconfig, which VS Code copies in here,
+# and the copy can stop git from asking the host.
+set -euo pipefail
+
+# Git may call "gh auth git-credential" for a token: don't ask git for one in turn.
+if [[ -z ${GH_TOKEN:-}${GITHUB_TOKEN:-} && "${*:1:2}" != "auth git-credential" ]]; then
+  # The empty GIT_ASKPASS and GIT_TERMINAL_PROMPT=0 make git fail instead of prompting.
+  token=$(printf 'protocol=https\nhost=github.com\n\n' |
+    GIT_ASKPASS='' GIT_TERMINAL_PROMPT=0 git credential fill 2>/dev/null |
+    sed -n 's/^password=//p') || true
+  if [[ -n $token ]]; then
+    export GH_TOKEN=$token
+  else
+    echo "gh: no GitHub login from the host; see $0 to set it up" >&2
+  fi
+fi
+
+exec /usr/bin/gh "$@"

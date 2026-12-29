@@ -1,0 +1,511 @@
+{
+ "stopPointSequences": [
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUWRP",
+     "name": "West Ruislip Underground Station",
+     "topMostParentId": "HUBWRU"
+    },
+    {
+     "id": "940GZZLURSG",
+     "name": "Ruislip Gardens Underground Station",
+     "topMostParentId": "940GZZLURSG"
+    },
+    {
+     "id": "940GZZLUSRP",
+     "name": "South Ruislip Underground Station",
+     "topMostParentId": "HUBSRU"
+    },
+    {
+     "id": "940GZZLUNHT",
+     "name": "Northolt Underground Station",
+     "topMostParentId": "940GZZLUNHT"
+    },
+    {
+     "id": "940GZZLUGFD",
+     "name": "Greenford Underground Station",
+     "topMostParentId": "HUBGFD"
+    },
+    {
+     "id": "940GZZLUPVL",
+     "name": "Perivale Underground Station",
+     "topMostParentId": "940GZZLUPVL"
+    },
+    {
+     "id": "940GZZLUHGR",
+     "name": "Hanger Lane Underground Station",
+     "topMostParentId": "940GZZLUHGR"
+    },
+    {
+     "id": "940GZZLUNAN",
+     "name": "North Acton Underground Station",
+     "topMostParentId": "940GZZLUNAN"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUNAN",
+     "name": "North Acton Underground Station",
+     "topMostParentId": "940GZZLUNAN"
+    },
+    {
+     "id": "940GZZLUEAN",
+     "name": "East Acton Underground Station",
+     "topMostParentId": "940GZZLUEAN"
+    },
+    {
+     "id": "940GZZLUWCY",
+     "name": "White City Underground Station",
+     "topMostParentId": "940GZZLUWCY"
+    },
+    {
+     "id": "940GZZLUSBC",
+     "name": "Shepherd's Bush (Central) Underground Station",
+     "topMostParentId": "HUBSPB"
+    },
+    {
+     "id": "940GZZLUHPK",
+     "name": "Holland Park Underground Station",
+     "topMostParentId": "940GZZLUHPK"
+    },
+    {
+     "id": "940GZZLUNHG",
+     "name": "Notting Hill Gate Underground Station",
+     "topMostParentId": "940GZZLUNHG"
+    },
+    {
+     "id": "940GZZLUQWY",
+     "name": "Queensway Underground Station",
+     "topMostParentId": "940GZZLUQWY"
+    },
+    {
+     "id": "940GZZLULGT",
+     "name": "Lancaster Gate Underground Station",
+     "topMostParentId": "940GZZLULGT"
+    },
+    {
+     "id": "940GZZLUMBA",
+     "name": "Marble Arch Underground Station",
+     "topMostParentId": "940GZZLUMBA"
+    },
+    {
+     "id": "940GZZLUBND",
+     "name": "Bond Street Underground Station",
+     "topMostParentId": "HUBBDS"
+    },
+    {
+     "id": "940GZZLUOXC",
+     "name": "Oxford Circus Underground Station",
+     "topMostParentId": "940GZZLUOXC"
+    },
+    {
+     "id": "940GZZLUTCR",
+     "name": "Tottenham Court Road Underground Station",
+     "topMostParentId": "HUBTCR"
+    },
+    {
+     "id": "940GZZLUHBN",
+     "name": "Holborn Underground Station",
+     "topMostParentId": "940GZZLUHBN"
+    },
+    {
+     "id": "940GZZLUCHL",
+     "name": "Chancery Lane Underground Station",
+     "topMostParentId": "940GZZLUCHL"
+    },
+    {
+     "id": "940GZZLUSPU",
+     "name": "St. Paul's Underground Station",
+     "topMostParentId": "940GZZLUSPU"
+    },
+    {
+     "id": "940GZZLUBNK",
+     "name": "Bank Underground Station",
+     "topMostParentId": "HUBBAN"
+    },
+    {
+     "id": "940GZZLULVT",
+     "name": "Liverpool Street Underground Station",
+     "topMostParentId": "HUBLST"
+    },
+    {
+     "id": "940GZZLUBLG",
+     "name": "Bethnal Green Underground Station",
+     "topMostParentId": "940GZZLUBLG"
+    },
+    {
+     "id": "940GZZLUMED",
+     "name": "Mile End Underground Station",
+     "topMostParentId": "940GZZLUMED"
+    },
+    {
+     "id": "940GZZLUSTD",
+     "name": "Stratford Underground Station",
+     "topMostParentId": "HUBSRA"
+    },
+    {
+     "id": "940GZZLULYN",
+     "name": "Leyton Underground Station",
+     "topMostParentId": "940GZZLULYN"
+    },
+    {
+     "id": "940GZZLULYS",
+     "name": "Leytonstone Underground Station",
+     "topMostParentId": "940GZZLULYS"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLULYS",
+     "name": "Leytonstone Underground Station",
+     "topMostParentId": "940GZZLULYS"
+    },
+    {
+     "id": "940GZZLUSNB",
+     "name": "Snaresbrook Underground Station",
+     "topMostParentId": "940GZZLUSNB"
+    },
+    {
+     "id": "940GZZLUSWF",
+     "name": "South Woodford Underground Station",
+     "topMostParentId": "940GZZLUSWF"
+    },
+    {
+     "id": "940GZZLUWOF",
+     "name": "Woodford Underground Station",
+     "topMostParentId": "940GZZLUWOF"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUWOF",
+     "name": "Woodford Underground Station",
+     "topMostParentId": "940GZZLUWOF"
+    },
+    {
+     "id": "940GZZLUBKH",
+     "name": "Buckhurst Hill Underground Station",
+     "topMostParentId": "940GZZLUBKH"
+    },
+    {
+     "id": "940GZZLULGN",
+     "name": "Loughton Underground Station",
+     "topMostParentId": "940GZZLULGN"
+    },
+    {
+     "id": "940GZZLUDBN",
+     "name": "Debden Underground Station",
+     "topMostParentId": "940GZZLUDBN"
+    },
+    {
+     "id": "940GZZLUTHB",
+     "name": "Theydon Bois Underground Station",
+     "topMostParentId": "940GZZLUTHB"
+    },
+    {
+     "id": "940GZZLUEPG",
+     "name": "Epping Underground Station",
+     "topMostParentId": "940GZZLUEPG"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLULYS",
+     "name": "Leytonstone Underground Station",
+     "topMostParentId": "940GZZLULYS"
+    },
+    {
+     "id": "940GZZLUWSD",
+     "name": "Wanstead Underground Station",
+     "topMostParentId": "940GZZLUWSD"
+    },
+    {
+     "id": "940GZZLURBG",
+     "name": "Redbridge Underground Station",
+     "topMostParentId": "940GZZLURBG"
+    },
+    {
+     "id": "940GZZLUGTH",
+     "name": "Gants Hill Underground Station",
+     "topMostParentId": "940GZZLUGTH"
+    },
+    {
+     "id": "940GZZLUNBP",
+     "name": "Newbury Park Underground Station",
+     "topMostParentId": "940GZZLUNBP"
+    },
+    {
+     "id": "940GZZLUBKE",
+     "name": "Barkingside Underground Station",
+     "topMostParentId": "940GZZLUBKE"
+    },
+    {
+     "id": "940GZZLUFLP",
+     "name": "Fairlop Underground Station",
+     "topMostParentId": "940GZZLUFLP"
+    },
+    {
+     "id": "940GZZLUHLT",
+     "name": "Hainault Underground Station",
+     "topMostParentId": "940GZZLUHLT"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUWOF",
+     "name": "Woodford Underground Station",
+     "topMostParentId": "940GZZLUWOF"
+    },
+    {
+     "id": "940GZZLURVY",
+     "name": "Roding Valley Underground Station",
+     "topMostParentId": "940GZZLURVY"
+    },
+    {
+     "id": "940GZZLUCWL",
+     "name": "Chigwell Underground Station",
+     "topMostParentId": "940GZZLUCWL"
+    },
+    {
+     "id": "940GZZLUGGH",
+     "name": "Grange Hill Underground Station",
+     "topMostParentId": "940GZZLUGGH"
+    },
+    {
+     "id": "940GZZLUHLT",
+     "name": "Hainault Underground Station",
+     "topMostParentId": "940GZZLUHLT"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUEBY",
+     "name": "Ealing Broadway Underground Station",
+     "topMostParentId": "HUBEAL"
+    },
+    {
+     "id": "940GZZLUWTA",
+     "name": "West Acton Underground Station",
+     "topMostParentId": "940GZZLUWTA"
+    },
+    {
+     "id": "940GZZLUNAN",
+     "name": "North Acton Underground Station",
+     "topMostParentId": "940GZZLUNAN"
+    }
+   ]
+  }
+ ],
+ "orderedLineRoutes": [
+  {
+   "name": "Ealing Broadway  &harr;  Epping ",
+   "naptanIds": [
+    "940GZZLUEBY",
+    "940GZZLUWTA",
+    "940GZZLUNAN",
+    "940GZZLUEAN",
+    "940GZZLUWCY",
+    "940GZZLUSBC",
+    "940GZZLUHPK",
+    "940GZZLUNHG",
+    "940GZZLUQWY",
+    "940GZZLULGT",
+    "940GZZLUMBA",
+    "940GZZLUBND",
+    "940GZZLUOXC",
+    "940GZZLUTCR",
+    "940GZZLUHBN",
+    "940GZZLUCHL",
+    "940GZZLUSPU",
+    "940GZZLUBNK",
+    "940GZZLULVT",
+    "940GZZLUBLG",
+    "940GZZLUMED",
+    "940GZZLUSTD",
+    "940GZZLULYN",
+    "940GZZLULYS",
+    "940GZZLUSNB",
+    "940GZZLUSWF",
+    "940GZZLUWOF",
+    "940GZZLUBKH",
+    "940GZZLULGN",
+    "940GZZLUDBN",
+    "940GZZLUTHB",
+    "940GZZLUEPG"
+   ]
+  },
+  {
+   "name": "Ealing Broadway  &harr;  Hainault ",
+   "naptanIds": [
+    "940GZZLUEBY",
+    "940GZZLUWTA",
+    "940GZZLUNAN",
+    "940GZZLUEAN",
+    "940GZZLUWCY",
+    "940GZZLUSBC",
+    "940GZZLUHPK",
+    "940GZZLUNHG",
+    "940GZZLUQWY",
+    "940GZZLULGT",
+    "940GZZLUMBA",
+    "940GZZLUBND",
+    "940GZZLUOXC",
+    "940GZZLUTCR",
+    "940GZZLUHBN",
+    "940GZZLUCHL",
+    "940GZZLUSPU",
+    "940GZZLUBNK",
+    "940GZZLULVT",
+    "940GZZLUBLG",
+    "940GZZLUMED",
+    "940GZZLUSTD",
+    "940GZZLULYN",
+    "940GZZLULYS",
+    "940GZZLUWSD",
+    "940GZZLURBG",
+    "940GZZLUGTH",
+    "940GZZLUNBP",
+    "940GZZLUBKE",
+    "940GZZLUFLP",
+    "940GZZLUHLT"
+   ]
+  },
+  {
+   "name": "West Ruislip  &harr;  Epping ",
+   "naptanIds": [
+    "940GZZLUWRP",
+    "940GZZLURSG",
+    "940GZZLUSRP",
+    "940GZZLUNHT",
+    "940GZZLUGFD",
+    "940GZZLUPVL",
+    "940GZZLUHGR",
+    "940GZZLUNAN",
+    "940GZZLUEAN",
+    "940GZZLUWCY",
+    "940GZZLUSBC",
+    "940GZZLUHPK",
+    "940GZZLUNHG",
+    "940GZZLUQWY",
+    "940GZZLULGT",
+    "940GZZLUMBA",
+    "940GZZLUBND",
+    "940GZZLUOXC",
+    "940GZZLUTCR",
+    "940GZZLUHBN",
+    "940GZZLUCHL",
+    "940GZZLUSPU",
+    "940GZZLUBNK",
+    "940GZZLULVT",
+    "940GZZLUBLG",
+    "940GZZLUMED",
+    "940GZZLUSTD",
+    "940GZZLULYN",
+    "940GZZLULYS",
+    "940GZZLUSNB",
+    "940GZZLUSWF",
+    "940GZZLUWOF",
+    "940GZZLUBKH",
+    "940GZZLULGN",
+    "940GZZLUDBN",
+    "940GZZLUTHB",
+    "940GZZLUEPG"
+   ]
+  },
+  {
+   "name": "West Ruislip  &harr;  Hainault  via Woodford",
+   "naptanIds": [
+    "940GZZLUWRP",
+    "940GZZLURSG",
+    "940GZZLUSRP",
+    "940GZZLUNHT",
+    "940GZZLUGFD",
+    "940GZZLUPVL",
+    "940GZZLUHGR",
+    "940GZZLUNAN",
+    "940GZZLUEAN",
+    "940GZZLUWCY",
+    "940GZZLUSBC",
+    "940GZZLUHPK",
+    "940GZZLUNHG",
+    "940GZZLUQWY",
+    "940GZZLULGT",
+    "940GZZLUMBA",
+    "940GZZLUBND",
+    "940GZZLUOXC",
+    "940GZZLUTCR",
+    "940GZZLUHBN",
+    "940GZZLUCHL",
+    "940GZZLUSPU",
+    "940GZZLUBNK",
+    "940GZZLULVT",
+    "940GZZLUBLG",
+    "940GZZLUMED",
+    "940GZZLUSTD",
+    "940GZZLULYN",
+    "940GZZLULYS",
+    "940GZZLUSNB",
+    "940GZZLUSWF",
+    "940GZZLUWOF",
+    "940GZZLURVY",
+    "940GZZLUCWL",
+    "940GZZLUGGH",
+    "940GZZLUHLT"
+   ]
+  },
+  {
+   "name": "West Ruislip  &harr;  Hainault  via Newbury Park",
+   "naptanIds": [
+    "940GZZLUWRP",
+    "940GZZLURSG",
+    "940GZZLUSRP",
+    "940GZZLUNHT",
+    "940GZZLUGFD",
+    "940GZZLUPVL",
+    "940GZZLUHGR",
+    "940GZZLUNAN",
+    "940GZZLUEAN",
+    "940GZZLUWCY",
+    "940GZZLUSBC",
+    "940GZZLUHPK",
+    "940GZZLUNHG",
+    "940GZZLUQWY",
+    "940GZZLULGT",
+    "940GZZLUMBA",
+    "940GZZLUBND",
+    "940GZZLUOXC",
+    "940GZZLUTCR",
+    "940GZZLUHBN",
+    "940GZZLUCHL",
+    "940GZZLUSPU",
+    "940GZZLUBNK",
+    "940GZZLULVT",
+    "940GZZLUBLG",
+    "940GZZLUMED",
+    "940GZZLUSTD",
+    "940GZZLULYN",
+    "940GZZLULYS",
+    "940GZZLUWSD",
+    "940GZZLURBG",
+    "940GZZLUGTH",
+    "940GZZLUNBP",
+    "940GZZLUBKE",
+    "940GZZLUFLP",
+    "940GZZLUHLT"
+   ]
+  }
+ ]
+}

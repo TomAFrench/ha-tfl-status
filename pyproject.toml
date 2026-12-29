@@ -1,0 +1,35 @@
+[project]
+name = "ha-tfl-status"
+version = "0.1.0" # x-release-please-version
+description = "Home Assistant integration for TfL disruption on your journeys"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.14.2"
+
+[project.urls]
+Repository = "https://github.com/TomAFrench/ha-tfl-status"
+Issues = "https://github.com/TomAFrench/ha-tfl-status/issues"
+
+[dependency-groups]
+# This also pins the Home Assistant version that the tests run on.
+dev = ["pytest-homeassistant-custom-component==0.13.375", "ruff"]
+
+[tool.uv]
+package = false
+# Home Assistant's own pin, from its package_constraints.txt. The test harness breaks
+# with a newer one. Update it with the harness.
+constraint-dependencies = ["habluetooth==7.1.2"]
+# Ubuntu's own Python leaves out parts of the standard library.
+python-preference = "only-managed"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["ASYNC", "B", "E", "F", "I", "RUF", "SIM", "UP", "W"]
+ignore = ["RUF001", "RUF012"]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+known-first-party = ["custom_components", "tests"]

@@ -1,0 +1,281 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "This checks for disruption between your stations, using TfL's public data. No account or API key is needed.\n\nOnce it's added, use **Add journey** for each journey you want to track."
+      }
+    },
+    "error": {
+      "cannot_connect": "Couldn't get data from TfL. Try again in a moment."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Calendar link",
+        "data": {
+          "ical_enabled": "Share planned disruption as an iCal link",
+          "ical_reset": "Replace the link with a new one"
+        },
+        "data_description": {
+          "ical_enabled": "Lets calendar apps subscribe. Anyone who has the link can see your journeys' names and lines.",
+          "ical_reset": "The old link stops working."
+        }
+      },
+      "link": {
+        "title": "Subscribe to this link",
+        "description": "Add this to your calendar app as a subscription, then select **Submit** to save. Keep it private.\n\n`{url}`"
+      }
+    }
+  },
+  "config_subentries": {
+    "commute": {
+      "entry_type": "Commute",
+      "initiate_flow": {
+        "user": "Add commute",
+        "reconfigure": "Change commute"
+      },
+      "step": {
+        "user": {
+          "title": "New commute",
+          "description": "Combines a journey there and a journey back into one sensor that says whether you can travel today.",
+          "data": {
+            "name": "Name",
+            "outbound": "Journey there",
+            "inbound": "Journey back"
+          },
+          "data_description": {
+            "name": "For example, Office",
+            "outbound": "The one you make first.",
+            "inbound": "The one you make later in the day."
+          }
+        },
+        "reconfigure": {
+          "title": "Change commute",
+          "data": {
+            "name": "Name",
+            "outbound": "Journey there",
+            "inbound": "Journey back"
+          },
+          "data_description": {
+            "name": "For example, Office",
+            "outbound": "The one you make first.",
+            "inbound": "The one you make later in the day."
+          }
+        }
+      },
+      "error": {
+        "same_journey": "Choose two different journeys.",
+        "no_name": "Enter a name."
+      },
+      "abort": {
+        "needs_two_journeys": "Add a journey there and a journey back first."
+      }
+    },
+    "journey": {
+      "entry_type": "Journey",
+      "initiate_flow": {
+        "user": "Add journey",
+        "reconfigure": "Change journey"
+      },
+      "step": {
+        "user": {
+          "title": "Add journey",
+          "menu_options": {
+            "new": "New journey",
+            "reverse": "Way back for a journey you've added"
+          }
+        },
+        "new": {
+          "title": "New journey",
+          "data": {
+            "name": "Name",
+            "origin": "From",
+            "changes": "Change at",
+            "destination": "To",
+            "days": "Days",
+            "window_start": "Earliest you set off",
+            "window_end": "Latest you arrive",
+            "lead_minutes": "Start alerts this long before"
+          },
+          "data_description": {
+            "name": "For example, Home to work",
+            "origin": "Type to search. Tube, Overground, DLR, Elizabeth line and tram stops.",
+            "changes": "Every station where you change, in order. Leave empty if you don't change. If you walk between two stations, add both.",
+            "destination": "Where you get off the last train.",
+            "days": "The days you usually make this trip.",
+            "window_start": "The earliest that you might leave.",
+            "window_end": "Can be after midnight.",
+            "lead_minutes": "Disruption that clears up before then won't alert you."
+          },
+          "sections": {
+            "return": {
+              "name": "The way back",
+              "data": {
+                "add_return": "Add the way back too",
+                "window_start": "Earliest you set off",
+                "window_end": "Latest you arrive"
+              },
+              "data_description": {
+                "add_return": "The same route in reverse, on the same days, as a journey of its own.",
+                "window_start": "The earliest that you might leave to come back.",
+                "window_end": "Can be after midnight."
+              },
+              "description": "Optional. Adds your trip home at the same time."
+            }
+          }
+        },
+        "reconfigure": {
+          "title": "Change journey",
+          "data": {
+            "name": "Name",
+            "origin": "From",
+            "changes": "Change at",
+            "destination": "To",
+            "days": "Days",
+            "window_start": "Earliest you set off",
+            "window_end": "Latest you arrive",
+            "lead_minutes": "Start alerts this long before"
+          },
+          "data_description": {
+            "name": "For example, Home to work",
+            "origin": "Type to search. Tube, Overground, DLR, Elizabeth line and tram stops.",
+            "changes": "Every station where you change, in order. Leave empty if you don't change. If you walk between two stations, add both.",
+            "destination": "Where you get off the last train.",
+            "days": "The days you usually make this trip.",
+            "window_start": "The earliest that you might leave.",
+            "window_end": "Can be after midnight.",
+            "lead_minutes": "Disruption that clears up before then won't alert you."
+          }
+        },
+        "line": {
+          "title": "{origin} to {destination}",
+          "description": "More than one line runs directly between these stations.",
+          "data": {
+            "line": "Line you use"
+          },
+          "data_description": {
+            "line": "Only disruption on this line will count."
+          }
+        },
+        "reverse": {
+          "title": "Add the way back",
+          "data": {
+            "journey": "Journey to reverse"
+          },
+          "data_description": {
+            "journey": "You can check the days and times next."
+          }
+        },
+        "return": {
+          "title": "The way back",
+          "description": "{route}",
+          "data": {
+            "name": "Name",
+            "days": "Days",
+            "window_start": "Earliest you set off",
+            "window_end": "Latest you arrive",
+            "lead_minutes": "Start alerts this long before"
+          },
+          "data_description": {
+            "name": "For example, Work to home",
+            "days": "The days you usually make this trip.",
+            "window_start": "The earliest that you might leave.",
+            "window_end": "Can be after midnight.",
+            "lead_minutes": "Disruption that clears up before then won't alert you."
+          }
+        }
+      },
+      "error": {
+        "cannot_connect": "Couldn't get data from TfL. Try again in a moment.",
+        "same_station": "Choose two different stations.",
+        "no_direct_train": "No train goes directly from {origin} to {destination}. Add the station where you change between them.",
+        "no_return": "No {line} train goes directly from {origin} to {destination}, so the way back can't be added for you. Add it as a new journey instead.",
+        "no_days": "Choose at least one day.",
+        "same_time": "The two times must be different.",
+        "missing_station": "Choose the stations you travel from and to.",
+        "missing_return_times": "Choose the times for the way back.",
+        "no_name": "Enter a name.",
+        "station_gone": "TfL no longer lists {stations}. Check the stations before you save."
+      },
+      "abort": {
+        "cannot_connect": "Couldn't get data from TfL. Try again in a moment."
+      }
+    }
+  },
+  "selector": {
+    "days": {
+      "options": {
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "sun": "Sunday"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "good_service": "Good service",
+          "minor": "Minor disruption",
+          "severe": "Severe disruption",
+          "no_service": "No service on part of the journey"
+        }
+      },
+      "commute": {
+        "name": "Can I travel today",
+        "state": {
+          "good_service": "Yes",
+          "minor": "Yes, with minor disruption",
+          "severe": "Maybe, there's severe disruption",
+          "no_service": "No, part of the route has no service",
+          "no_trip": "No more trips today"
+        }
+      }
+    },
+    "binary_sensor": {
+      "disrupted": {
+        "name": "Disrupted now"
+      },
+      "at_risk": {
+        "name": "Trip at risk"
+      }
+    },
+    "calendar": {
+      "planned": {
+        "name": "Planned disruption"
+      }
+    },
+    "event": {
+      "alert": {
+        "name": "Trip alert",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "disrupted": "Disrupted",
+              "worsened": "Got worse",
+              "cleared": "Cleared"
+            }
+          }
+        }
+      },
+      "strike": {
+        "name": "Strike alert",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "announced": "Announced",
+              "updated": "Updated",
+              "unlisted": "No longer listed"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "tfl_status",
+  "name": "TfL Journey Status",
+  "codeowners": [
+    "@TomAFrench"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/TomAFrench/ha-tfl-status",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/TomAFrench/ha-tfl-status/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

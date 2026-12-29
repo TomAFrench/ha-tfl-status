@@ -1,0 +1,630 @@
+{
+ "stopPointSequences": [
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUMDN",
+     "name": "Morden Underground Station",
+     "topMostParentId": "940GZZLUMDN"
+    },
+    {
+     "id": "940GZZLUSWN",
+     "name": "South Wimbledon Underground Station",
+     "topMostParentId": "940GZZLUSWN"
+    },
+    {
+     "id": "940GZZLUCSD",
+     "name": "Colliers Wood Underground Station",
+     "topMostParentId": "940GZZLUCSD"
+    },
+    {
+     "id": "940GZZLUTBY",
+     "name": "Tooting Broadway Underground Station",
+     "topMostParentId": "940GZZLUTBY"
+    },
+    {
+     "id": "940GZZLUTBC",
+     "name": "Tooting Bec Underground Station",
+     "topMostParentId": "940GZZLUTBC"
+    },
+    {
+     "id": "940GZZLUBLM",
+     "name": "Balham Underground Station",
+     "topMostParentId": "HUBBAL"
+    },
+    {
+     "id": "940GZZLUCPS",
+     "name": "Clapham South Underground Station",
+     "topMostParentId": "940GZZLUCPS"
+    },
+    {
+     "id": "940GZZLUCPC",
+     "name": "Clapham Common Underground Station",
+     "topMostParentId": "940GZZLUCPC"
+    },
+    {
+     "id": "940GZZLUCPN",
+     "name": "Clapham North Underground Station",
+     "topMostParentId": "940GZZLUCPN"
+    },
+    {
+     "id": "940GZZLUSKW",
+     "name": "Stockwell Underground Station",
+     "topMostParentId": "940GZZLUSKW"
+    },
+    {
+     "id": "940GZZLUOVL",
+     "name": "Oval Underground Station",
+     "topMostParentId": "940GZZLUOVL"
+    },
+    {
+     "id": "940GZZLUKNG",
+     "name": "Kennington Underground Station",
+     "topMostParentId": "940GZZLUKNG"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUKNG",
+     "name": "Kennington Underground Station",
+     "topMostParentId": "940GZZLUKNG"
+    },
+    {
+     "id": "940GZZLUWLO",
+     "name": "Waterloo Underground Station",
+     "topMostParentId": "HUBWAT"
+    },
+    {
+     "id": "940GZZLUEMB",
+     "name": "Embankment Underground Station",
+     "topMostParentId": "940GZZLUEMB"
+    },
+    {
+     "id": "940GZZLUCHX",
+     "name": "Charing Cross Underground Station",
+     "topMostParentId": "HUBCHX"
+    },
+    {
+     "id": "940GZZLULSQ",
+     "name": "Leicester Square Underground Station",
+     "topMostParentId": "940GZZLULSQ"
+    },
+    {
+     "id": "940GZZLUTCR",
+     "name": "Tottenham Court Road Underground Station",
+     "topMostParentId": "HUBTCR"
+    },
+    {
+     "id": "940GZZLUGDG",
+     "name": "Goodge Street Underground Station",
+     "topMostParentId": "940GZZLUGDG"
+    },
+    {
+     "id": "940GZZLUWRR",
+     "name": "Warren Street Underground Station",
+     "topMostParentId": "940GZZLUWRR"
+    },
+    {
+     "id": "940GZZLUEUS",
+     "name": "Euston Underground Station",
+     "topMostParentId": "HUBEUS"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUEUS",
+     "name": "Euston Underground Station",
+     "topMostParentId": "HUBEUS"
+    },
+    {
+     "id": "940GZZLUMTC",
+     "name": "Mornington Crescent Underground Station",
+     "topMostParentId": "940GZZLUMTC"
+    },
+    {
+     "id": "940GZZLUCTN",
+     "name": "Camden Town Underground Station",
+     "topMostParentId": "940GZZLUCTN"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUCTN",
+     "name": "Camden Town Underground Station",
+     "topMostParentId": "940GZZLUCTN"
+    },
+    {
+     "id": "940GZZLUKSH",
+     "name": "Kentish Town Underground Station",
+     "topMostParentId": "HUBKTN"
+    },
+    {
+     "id": "940GZZLUTFP",
+     "name": "Tufnell Park Underground Station",
+     "topMostParentId": "940GZZLUTFP"
+    },
+    {
+     "id": "940GZZLUACY",
+     "name": "Archway Underground Station",
+     "topMostParentId": "940GZZLUACY"
+    },
+    {
+     "id": "940GZZLUHGT",
+     "name": "Highgate Underground Station",
+     "topMostParentId": "940GZZLUHGT"
+    },
+    {
+     "id": "940GZZLUEFY",
+     "name": "East Finchley Underground Station",
+     "topMostParentId": "940GZZLUEFY"
+    },
+    {
+     "id": "940GZZLUFYC",
+     "name": "Finchley Central Underground Station",
+     "topMostParentId": "940GZZLUFYC"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUFYC",
+     "name": "Finchley Central Underground Station",
+     "topMostParentId": "940GZZLUFYC"
+    },
+    {
+     "id": "940GZZLUWFN",
+     "name": "West Finchley Underground Station",
+     "topMostParentId": "940GZZLUWFN"
+    },
+    {
+     "id": "940GZZLUWOP",
+     "name": "Woodside Park Underground Station",
+     "topMostParentId": "940GZZLUWOP"
+    },
+    {
+     "id": "940GZZLUTAW",
+     "name": "Totteridge & Whetstone Underground Station",
+     "topMostParentId": "940GZZLUTAW"
+    },
+    {
+     "id": "940GZZLUHBT",
+     "name": "High Barnet Underground Station",
+     "topMostParentId": "940GZZLUHBT"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUKNG",
+     "name": "Kennington Underground Station",
+     "topMostParentId": "940GZZLUKNG"
+    },
+    {
+     "id": "940GZZLUEAC",
+     "name": "Elephant & Castle Underground Station",
+     "topMostParentId": "HUBEPH"
+    },
+    {
+     "id": "940GZZLUBOR",
+     "name": "Borough Underground Station",
+     "topMostParentId": "940GZZLUBOR"
+    },
+    {
+     "id": "940GZZLULNB",
+     "name": "London Bridge Underground Station",
+     "topMostParentId": "HUBLBG"
+    },
+    {
+     "id": "940GZZLUBNK",
+     "name": "Bank Underground Station",
+     "topMostParentId": "HUBBAN"
+    },
+    {
+     "id": "940GZZLUMGT",
+     "name": "Moorgate Underground Station",
+     "topMostParentId": "HUBZMG"
+    },
+    {
+     "id": "940GZZLUODS",
+     "name": "Old Street Underground Station",
+     "topMostParentId": "HUBOLD"
+    },
+    {
+     "id": "940GZZLUAGL",
+     "name": "Angel Underground Station",
+     "topMostParentId": "940GZZLUAGL"
+    },
+    {
+     "id": "940GZZLUKSX",
+     "name": "King's Cross St. Pancras Underground Station",
+     "topMostParentId": "HUBKGX"
+    },
+    {
+     "id": "940GZZLUEUS",
+     "name": "Euston Underground Station",
+     "topMostParentId": "HUBEUS"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUEUS",
+     "name": "Euston Underground Station",
+     "topMostParentId": "HUBEUS"
+    },
+    {
+     "id": "940GZZLUCTN",
+     "name": "Camden Town Underground Station",
+     "topMostParentId": "940GZZLUCTN"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUCTN",
+     "name": "Camden Town Underground Station",
+     "topMostParentId": "940GZZLUCTN"
+    },
+    {
+     "id": "940GZZLUCFM",
+     "name": "Chalk Farm Underground Station",
+     "topMostParentId": "940GZZLUCFM"
+    },
+    {
+     "id": "940GZZLUBZP",
+     "name": "Belsize Park Underground Station",
+     "topMostParentId": "940GZZLUBZP"
+    },
+    {
+     "id": "940GZZLUHTD",
+     "name": "Hampstead Underground Station",
+     "topMostParentId": "940GZZLUHTD"
+    },
+    {
+     "id": "940GZZLUGGN",
+     "name": "Golders Green Underground Station",
+     "topMostParentId": "940GZZLUGGN"
+    },
+    {
+     "id": "940GZZLUBTX",
+     "name": "Brent Cross Underground Station",
+     "topMostParentId": "940GZZLUBTX"
+    },
+    {
+     "id": "940GZZLUHCL",
+     "name": "Hendon Central Underground Station",
+     "topMostParentId": "940GZZLUHCL"
+    },
+    {
+     "id": "940GZZLUCND",
+     "name": "Colindale Underground Station",
+     "topMostParentId": "940GZZLUCND"
+    },
+    {
+     "id": "940GZZLUBTK",
+     "name": "Burnt Oak Underground Station",
+     "topMostParentId": "940GZZLUBTK"
+    },
+    {
+     "id": "940GZZLUEGW",
+     "name": "Edgware Underground Station",
+     "topMostParentId": "940GZZLUEGW"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZLUFYC",
+     "name": "Finchley Central Underground Station",
+     "topMostParentId": "940GZZLUFYC"
+    },
+    {
+     "id": "940GZZLUMHL",
+     "name": "Mill Hill East Underground Station",
+     "topMostParentId": "940GZZLUMHL"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "940GZZBPSUST",
+     "name": "Battersea Power Station Underground Station",
+     "topMostParentId": "940GZZBPSUST"
+    },
+    {
+     "id": "940GZZNEUGST",
+     "name": "Nine Elms Underground Station",
+     "topMostParentId": "940GZZNEUGST"
+    },
+    {
+     "id": "940GZZLUKNG",
+     "name": "Kennington Underground Station",
+     "topMostParentId": "940GZZLUKNG"
+    }
+   ]
+  }
+ ],
+ "orderedLineRoutes": [
+  {
+   "name": "Battersea Power Station  &harr;  Edgware ",
+   "naptanIds": [
+    "940GZZBPSUST",
+    "940GZZNEUGST",
+    "940GZZLUKNG",
+    "940GZZLUWLO",
+    "940GZZLUEMB",
+    "940GZZLUCHX",
+    "940GZZLULSQ",
+    "940GZZLUTCR",
+    "940GZZLUGDG",
+    "940GZZLUWRR",
+    "940GZZLUEUS",
+    "940GZZLUMTC",
+    "940GZZLUCTN",
+    "940GZZLUCFM",
+    "940GZZLUBZP",
+    "940GZZLUHTD",
+    "940GZZLUGGN",
+    "940GZZLUBTX",
+    "940GZZLUHCL",
+    "940GZZLUCND",
+    "940GZZLUBTK",
+    "940GZZLUEGW"
+   ]
+  },
+  {
+   "name": "Battersea Power Station  &harr;  High Barnet ",
+   "naptanIds": [
+    "940GZZBPSUST",
+    "940GZZNEUGST",
+    "940GZZLUKNG",
+    "940GZZLUWLO",
+    "940GZZLUEMB",
+    "940GZZLUCHX",
+    "940GZZLULSQ",
+    "940GZZLUTCR",
+    "940GZZLUGDG",
+    "940GZZLUWRR",
+    "940GZZLUEUS",
+    "940GZZLUMTC",
+    "940GZZLUCTN",
+    "940GZZLUKSH",
+    "940GZZLUTFP",
+    "940GZZLUACY",
+    "940GZZLUHGT",
+    "940GZZLUEFY",
+    "940GZZLUFYC",
+    "940GZZLUWFN",
+    "940GZZLUWOP",
+    "940GZZLUTAW",
+    "940GZZLUHBT"
+   ]
+  },
+  {
+   "name": "Morden  &harr;  Edgware  via Bank",
+   "naptanIds": [
+    "940GZZLUMDN",
+    "940GZZLUSWN",
+    "940GZZLUCSD",
+    "940GZZLUTBY",
+    "940GZZLUTBC",
+    "940GZZLUBLM",
+    "940GZZLUCPS",
+    "940GZZLUCPC",
+    "940GZZLUCPN",
+    "940GZZLUSKW",
+    "940GZZLUOVL",
+    "940GZZLUKNG",
+    "940GZZLUEAC",
+    "940GZZLUBOR",
+    "940GZZLULNB",
+    "940GZZLUBNK",
+    "940GZZLUMGT",
+    "940GZZLUODS",
+    "940GZZLUAGL",
+    "940GZZLUKSX",
+    "940GZZLUEUS",
+    "940GZZLUCTN",
+    "940GZZLUCFM",
+    "940GZZLUBZP",
+    "940GZZLUHTD",
+    "940GZZLUGGN",
+    "940GZZLUBTX",
+    "940GZZLUHCL",
+    "940GZZLUCND",
+    "940GZZLUBTK",
+    "940GZZLUEGW"
+   ]
+  },
+  {
+   "name": "Morden  &harr;  Mill Hill East  via Bank",
+   "naptanIds": [
+    "940GZZLUMDN",
+    "940GZZLUSWN",
+    "940GZZLUCSD",
+    "940GZZLUTBY",
+    "940GZZLUTBC",
+    "940GZZLUBLM",
+    "940GZZLUCPS",
+    "940GZZLUCPC",
+    "940GZZLUCPN",
+    "940GZZLUSKW",
+    "940GZZLUOVL",
+    "940GZZLUKNG",
+    "940GZZLUEAC",
+    "940GZZLUBOR",
+    "940GZZLULNB",
+    "940GZZLUBNK",
+    "940GZZLUMGT",
+    "940GZZLUODS",
+    "940GZZLUAGL",
+    "940GZZLUKSX",
+    "940GZZLUEUS",
+    "940GZZLUCTN",
+    "940GZZLUKSH",
+    "940GZZLUTFP",
+    "940GZZLUACY",
+    "940GZZLUHGT",
+    "940GZZLUEFY",
+    "940GZZLUFYC",
+    "940GZZLUMHL"
+   ]
+  },
+  {
+   "name": "Morden  &harr;  High Barnet  via Bank",
+   "naptanIds": [
+    "940GZZLUMDN",
+    "940GZZLUSWN",
+    "940GZZLUCSD",
+    "940GZZLUTBY",
+    "940GZZLUTBC",
+    "940GZZLUBLM",
+    "940GZZLUCPS",
+    "940GZZLUCPC",
+    "940GZZLUCPN",
+    "940GZZLUSKW",
+    "940GZZLUOVL",
+    "940GZZLUKNG",
+    "940GZZLUEAC",
+    "940GZZLUBOR",
+    "940GZZLULNB",
+    "940GZZLUBNK",
+    "940GZZLUMGT",
+    "940GZZLUODS",
+    "940GZZLUAGL",
+    "940GZZLUKSX",
+    "940GZZLUEUS",
+    "940GZZLUCTN",
+    "940GZZLUKSH",
+    "940GZZLUTFP",
+    "940GZZLUACY",
+    "940GZZLUHGT",
+    "940GZZLUEFY",
+    "940GZZLUFYC",
+    "940GZZLUWFN",
+    "940GZZLUWOP",
+    "940GZZLUTAW",
+    "940GZZLUHBT"
+   ]
+  },
+  {
+   "name": "Morden  &harr;  Edgware  via Charing Cross",
+   "naptanIds": [
+    "940GZZLUMDN",
+    "940GZZLUSWN",
+    "940GZZLUCSD",
+    "940GZZLUTBY",
+    "940GZZLUTBC",
+    "940GZZLUBLM",
+    "940GZZLUCPS",
+    "940GZZLUCPC",
+    "940GZZLUCPN",
+    "940GZZLUSKW",
+    "940GZZLUOVL",
+    "940GZZLUKNG",
+    "940GZZLUWLO",
+    "940GZZLUEMB",
+    "940GZZLUCHX",
+    "940GZZLULSQ",
+    "940GZZLUTCR",
+    "940GZZLUGDG",
+    "940GZZLUWRR",
+    "940GZZLUEUS",
+    "940GZZLUMTC",
+    "940GZZLUCTN",
+    "940GZZLUCFM",
+    "940GZZLUBZP",
+    "940GZZLUHTD",
+    "940GZZLUGGN",
+    "940GZZLUBTX",
+    "940GZZLUHCL",
+    "940GZZLUCND",
+    "940GZZLUBTK",
+    "940GZZLUEGW"
+   ]
+  },
+  {
+   "name": "Morden  &harr;  Mill Hill East  via Charing Cross",
+   "naptanIds": [
+    "940GZZLUMDN",
+    "940GZZLUSWN",
+    "940GZZLUCSD",
+    "940GZZLUTBY",
+    "940GZZLUTBC",
+    "940GZZLUBLM",
+    "940GZZLUCPS",
+    "940GZZLUCPC",
+    "940GZZLUCPN",
+    "940GZZLUSKW",
+    "940GZZLUOVL",
+    "940GZZLUKNG",
+    "940GZZLUWLO",
+    "940GZZLUEMB",
+    "940GZZLUCHX",
+    "940GZZLULSQ",
+    "940GZZLUTCR",
+    "940GZZLUGDG",
+    "940GZZLUWRR",
+    "940GZZLUEUS",
+    "940GZZLUMTC",
+    "940GZZLUCTN",
+    "940GZZLUKSH",
+    "940GZZLUTFP",
+    "940GZZLUACY",
+    "940GZZLUHGT",
+    "940GZZLUEFY",
+    "940GZZLUFYC",
+    "940GZZLUMHL"
+   ]
+  },
+  {
+   "name": "Morden  &harr;  High Barnet  via Charing Cross",
+   "naptanIds": [
+    "940GZZLUMDN",
+    "940GZZLUSWN",
+    "940GZZLUCSD",
+    "940GZZLUTBY",
+    "940GZZLUTBC",
+    "940GZZLUBLM",
+    "940GZZLUCPS",
+    "940GZZLUCPC",
+    "940GZZLUCPN",
+    "940GZZLUSKW",
+    "940GZZLUOVL",
+    "940GZZLUKNG",
+    "940GZZLUWLO",
+    "940GZZLUEMB",
+    "940GZZLUCHX",
+    "940GZZLULSQ",
+    "940GZZLUTCR",
+    "940GZZLUGDG",
+    "940GZZLUWRR",
+    "940GZZLUEUS",
+    "940GZZLUMTC",
+    "940GZZLUCTN",
+    "940GZZLUKSH",
+    "940GZZLUTFP",
+    "940GZZLUACY",
+    "940GZZLUHGT",
+    "940GZZLUEFY",
+    "940GZZLUFYC",
+    "940GZZLUWFN",
+    "940GZZLUWOP",
+    "940GZZLUTAW",
+    "940GZZLUHBT"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "central",
+  "name": "Central",
+  "modeName": "tube"
+ },
+ {
+  "id": "northern",
+  "name": "Northern",
+  "modeName": "tube"
+ },
+ {
+  "id": "weaver",
+  "name": "Weaver",
+  "modeName": "overground"
+ }
+]

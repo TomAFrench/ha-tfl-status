@@ -1,0 +1,22 @@
+name: Release
+
+# Keeps a pull request open with the next version and its changelog, from the commits on
+# main. Merging it makes the release, which is what HACS offers to people.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write # For labels
+  pull-requests: write
+
+jobs:
+  release-please:
+    name: Release PR
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # GitHub holds the checks on this pull request until someone with write access
+      # selects "Approve workflows to run". Avoiding that would need another token.
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4

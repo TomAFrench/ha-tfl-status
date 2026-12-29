@@ -1,0 +1,2182 @@
+[
+ {
+  "id": "central",
+  "name": "Central",
+  "modeName": "tube",
+  "lineStatuses": [
+   {
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Central Line: Minor delays due to train cancellations. ",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-29T17:54:55Z",
+      "toDate": "2026-12-30T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "category": "RealTime",
+     "affectedRoutes": [
+      {
+       "direction": "inbound",
+       "originationName": "Epping Underground Station",
+       "destinationName": "West Ruislip Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUEPG"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUTHB"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUDBN"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLULGN"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKH"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUWOF"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUSWF"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUSNB"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUHGR"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUPVL"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "940GZZLUGFD"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHT"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "940GZZLUSRP"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "940GZZLURSG"
+         }
+        },
+        {
+         "ordinal": 36,
+         "stopPoint": {
+          "naptanId": "940GZZLUWRP"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "outbound",
+       "originationName": "West Ruislip Underground Station",
+       "destinationName": "Epping Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUWRP"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLURSG"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUSRP"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHT"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUGFD"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUPVL"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUHGR"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUSNB"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUSWF"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUWOF"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKH"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "940GZZLULGN"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "940GZZLUDBN"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "940GZZLUTHB"
+         }
+        },
+        {
+         "ordinal": 36,
+         "stopPoint": {
+          "naptanId": "940GZZLUEPG"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "inbound",
+       "originationName": "Hainault Underground Station",
+       "destinationName": "West Ruislip Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUHLT"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUFLP"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKE"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUNBP"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUGTH"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLURBG"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUWSD"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUHGR"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUPVL"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUGFD"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHT"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "940GZZLUSRP"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "940GZZLURSG"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "940GZZLUWRP"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "inbound",
+       "originationName": "Hainault Underground Station",
+       "destinationName": "West Ruislip Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUHLT"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUGGH"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUCWL"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLURVY"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUWOF"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUSWF"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUSNB"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUHGR"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUPVL"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUGFD"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHT"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "940GZZLUSRP"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "940GZZLURSG"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "940GZZLUWRP"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "outbound",
+       "originationName": "West Ruislip Underground Station",
+       "destinationName": "Hainault Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUWRP"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLURSG"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUSRP"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHT"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUGFD"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUPVL"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUHGR"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUWSD"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLURBG"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUGTH"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "940GZZLUNBP"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKE"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "940GZZLUFLP"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "940GZZLUHLT"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "outbound",
+       "originationName": "West Ruislip Underground Station",
+       "destinationName": "Hainault Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUWRP"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLURSG"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUSRP"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHT"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUGFD"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUPVL"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUHGR"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUSNB"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUSWF"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUWOF"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "940GZZLURVY"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "940GZZLUCWL"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "940GZZLUGGH"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "940GZZLUHLT"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "inbound",
+       "originationName": "Epping Underground Station",
+       "destinationName": "Ealing Broadway Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUEPG"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUTHB"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUDBN"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLULGN"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKH"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUWOF"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUSWF"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUSNB"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUWTA"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUEBY"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "outbound",
+       "originationName": "Ealing Broadway Underground Station",
+       "destinationName": "Epping Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUEBY"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUWTA"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUSNB"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUSWF"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUWOF"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKH"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLULGN"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUDBN"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUTHB"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "940GZZLUEPG"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "inbound",
+       "originationName": "Hainault Underground Station",
+       "destinationName": "Ealing Broadway Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUHLT"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUFLP"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKE"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUNBP"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUGTH"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLURBG"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUWSD"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUWTA"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUEBY"
+         }
+        }
+       ]
+      },
+      {
+       "direction": "outbound",
+       "originationName": "Ealing Broadway Underground Station",
+       "destinationName": "Hainault Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUEBY"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUWTA"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUNAN"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUEAN"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUWCY"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUSBC"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUHPK"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUNHG"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLUQWY"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLULGT"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "940GZZLUMBA"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUBND"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUOXC"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUTCR"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLUHBN"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUCHL"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUSPU"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLULVT"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUBLG"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUMED"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUSTD"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLULYN"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLULYS"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUWSD"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "940GZZLURBG"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "940GZZLUGTH"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "940GZZLUNBP"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "940GZZLUBKE"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "940GZZLUFLP"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "940GZZLUHLT"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "weaver",
+  "name": "Weaver",
+  "modeName": "overground",
+  "lineStatuses": [
+   {
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "validityPeriods": []
+   }
+  ]
+ }
+]

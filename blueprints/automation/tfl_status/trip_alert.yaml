@@ -1,0 +1,67 @@
+blueprint:
+  name: TfL trip alert
+  description: >-
+    Sends a notification when a trip you're about to make is disrupted, if it gets
+    worse, and if it clears up before you've finished travelling. Can also tell you
+    when a strike on your lines is announced, changed or no longer listed.
+  domain: automation
+  author: TomAFrench
+  source_url: https://github.com/TomAFrench/ha-tfl-status/blob/main/blueprints/automation/tfl_status/trip_alert.yaml
+  homeassistant:
+    min_version: 2026.10.0
+  input:
+    alerts:
+      name: Alerts
+      description: >-
+        The "Trip alert" entity of each journey, and "Strike alert" to hear about strikes.
+      selector:
+        entity:
+          multiple: true
+          filter:
+            - integration: tfl_status
+              domain: event
+    notify_actions:
+      name: Notification
+      description: >-
+        What to do. The variables "title" and "message" hold the text, so to notify a
+        phone, choose its notify action and set these to {{ title }} and {{ message }}.
+      default:
+        - action: notify.persistent_notification
+          data:
+            title: "{{ title }}"
+            message: "{{ message }}"
+      selector:
+        action:
+
+mode: queued
+max: 20
+
+triggers:
+  - trigger: state
+    entity_id: !input alerts
+    # After a restart or reload, the last alert comes back. That isn't news.
+    not_from: unavailable
+    not_to:
+      - unavailable
+      - unknown
+
+conditions:
+  # One of these is missing if the journey is being added or removed.
+  - condition: template
+    value_template: >-
+      {{ trigger.from_state is not none and trigger.to_state is not none }}
+
+actions:
+  - variables:
+      # Strike alerts name the lines. Trip alerts are about the whole journey.
+      subject: >-
+        {{ trigger.to_state.attributes.lines
+           or device_attr(trigger.entity_id, 'name') }}
+      heading: >-
+        {{ {'disrupted': 'Disruption', 'worsened': 'Disruption is worse',
+            'cleared': 'All clear', 'announced': 'Strike planned',
+            'updated': 'Strike update', 'unlisted': 'Strike no longer listed'}[trigger.to_state.attributes.event_type] }}
+      title: "{{ heading }}: {{ subject }}"
+      message: "{{ trigger.to_state.attributes.message }}"
+  - choose: []
+    default: !input notify_actions

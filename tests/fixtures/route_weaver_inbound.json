@@ -1,0 +1,229 @@
+{
+ "stopPointSequences": [
+  {
+   "stopPoint": [
+    {
+     "id": "910GCHESHNT",
+     "name": "Cheshunt Rail Station",
+     "topMostParentId": "910GCHESHNT"
+    },
+    {
+     "id": "910GTHBLDSG",
+     "name": "Theobalds Grove Rail Station",
+     "topMostParentId": "910GTHBLDSG"
+    },
+    {
+     "id": "910GTURKYST",
+     "name": "Turkey Street Rail Station",
+     "topMostParentId": "910GTURKYST"
+    },
+    {
+     "id": "910GSBURY",
+     "name": "Southbury Rail Station",
+     "topMostParentId": "910GSBURY"
+    },
+    {
+     "id": "910GEDMNGRN",
+     "name": "Edmonton Green Rail Station",
+     "topMostParentId": "910GEDMNGRN"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "910GEDMNGRN",
+     "name": "Edmonton Green Rail Station",
+     "topMostParentId": "910GEDMNGRN"
+    },
+    {
+     "id": "910GSIVRST",
+     "name": "Silver Street Rail Station",
+     "topMostParentId": "910GSIVRST"
+    },
+    {
+     "id": "910GWHHRTLA",
+     "name": "White Hart Lane Rail Station",
+     "topMostParentId": "910GWHHRTLA"
+    },
+    {
+     "id": "910GBRUCGRV",
+     "name": "Bruce Grove Rail Station",
+     "topMostParentId": "910GBRUCGRV"
+    },
+    {
+     "id": "910GSEVNSIS",
+     "name": "Seven Sisters Rail Station",
+     "topMostParentId": "HUBSVS"
+    },
+    {
+     "id": "910GSTMFDHL",
+     "name": "Stamford Hill Rail Station",
+     "topMostParentId": "910GSTMFDHL"
+    },
+    {
+     "id": "910GSTKNWNG",
+     "name": "Stoke Newington Rail Station",
+     "topMostParentId": "910GSTKNWNG"
+    },
+    {
+     "id": "910GRCTRYRD",
+     "name": "Rectory Road Rail Station",
+     "topMostParentId": "910GRCTRYRD"
+    },
+    {
+     "id": "910GHAKNYNM",
+     "name": "Hackney Downs Rail Station",
+     "topMostParentId": "910GHAKNYNM"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "910GHAKNYNM",
+     "name": "Hackney Downs Rail Station",
+     "topMostParentId": "910GHAKNYNM"
+    },
+    {
+     "id": "910GLONFLDS",
+     "name": "London Fields Rail Station",
+     "topMostParentId": "910GLONFLDS"
+    },
+    {
+     "id": "910GCAMHTH",
+     "name": "Cambridge Heath (London) Rail Station",
+     "topMostParentId": "910GCAMHTH"
+    },
+    {
+     "id": "910GBTHNLGR",
+     "name": "Bethnal Green Rail Station",
+     "topMostParentId": "910GBTHNLGR"
+    },
+    {
+     "id": "910GLIVST",
+     "name": "London Liverpool Street Rail Station",
+     "topMostParentId": "HUBLST"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "910GENFLDTN",
+     "name": "Enfield Town Rail Station",
+     "topMostParentId": "910GENFLDTN"
+    },
+    {
+     "id": "910GBHILLPK",
+     "name": "Bush Hill Park Rail Station",
+     "topMostParentId": "910GBHILLPK"
+    },
+    {
+     "id": "910GEDMNGRN",
+     "name": "Edmonton Green Rail Station",
+     "topMostParentId": "910GEDMNGRN"
+    }
+   ]
+  },
+  {
+   "stopPoint": [
+    {
+     "id": "910GCHINGFD",
+     "name": "Chingford Rail Station",
+     "topMostParentId": "910GCHINGFD"
+    },
+    {
+     "id": "910GHGHMSPK",
+     "name": "Highams Park Rail Station",
+     "topMostParentId": "910GHGHMSPK"
+    },
+    {
+     "id": "910GWDST",
+     "name": "Wood Street Rail Station",
+     "topMostParentId": "910GWDST"
+    },
+    {
+     "id": "910GWLTWCEN",
+     "name": "Walthamstow Central Rail Station",
+     "topMostParentId": "HUBWHC"
+    },
+    {
+     "id": "910GSTJMSST",
+     "name": "St James Street (London) Rail Station",
+     "topMostParentId": "910GSTJMSST"
+    },
+    {
+     "id": "910GCLAPTON",
+     "name": "Clapton Rail Station",
+     "topMostParentId": "910GCLAPTON"
+    },
+    {
+     "id": "910GHAKNYNM",
+     "name": "Hackney Downs Rail Station",
+     "topMostParentId": "910GHAKNYNM"
+    }
+   ]
+  }
+ ],
+ "orderedLineRoutes": [
+  {
+   "name": "Cheshunt  &harr;  London Liverpool Street ",
+   "naptanIds": [
+    "910GCHESHNT",
+    "910GTHBLDSG",
+    "910GTURKYST",
+    "910GSBURY",
+    "910GEDMNGRN",
+    "910GSIVRST",
+    "910GWHHRTLA",
+    "910GBRUCGRV",
+    "910GSEVNSIS",
+    "910GSTMFDHL",
+    "910GSTKNWNG",
+    "910GRCTRYRD",
+    "910GHAKNYNM",
+    "910GLONFLDS",
+    "910GCAMHTH",
+    "910GBTHNLGR",
+    "910GLIVST"
+   ]
+  },
+  {
+   "name": "Chingford  &harr;  London Liverpool Street ",
+   "naptanIds": [
+    "910GCHINGFD",
+    "910GHGHMSPK",
+    "910GWDST",
+    "910GWLTWCEN",
+    "910GSTJMSST",
+    "910GCLAPTON",
+    "910GHAKNYNM",
+    "910GLONFLDS",
+    "910GCAMHTH",
+    "910GBTHNLGR",
+    "910GLIVST"
+   ]
+  },
+  {
+   "name": "Enfield Town  &harr;  London Liverpool Street ",
+   "naptanIds": [
+    "910GENFLDTN",
+    "910GBHILLPK",
+    "910GEDMNGRN",
+    "910GSIVRST",
+    "910GWHHRTLA",
+    "910GBRUCGRV",
+    "910GSEVNSIS",
+    "910GSTMFDHL",
+    "910GSTKNWNG",
+    "910GRCTRYRD",
+    "910GHAKNYNM",
+    "910GLONFLDS",
+    "910GCAMHTH",
+    "910GBTHNLGR",
+    "910GLIVST"
+   ]
+  }
+ ]
+}

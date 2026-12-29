@@ -1,0 +1,30 @@
+{
+  "build": { "dockerfile": "Dockerfile", "context": ".." },
+  "features": {
+    "ghcr.io/devcontainers/features/node:2.1.1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {},
+    "ghcr.io/devcontainers-extra/features/shellcheck:1.1.0": {},
+    // Uses the host's GitHub login, through the wrapper in .devcontainer/gh
+    "ghcr.io/devcontainers/features/github-cli:1.1.3": {}
+  },
+  // Keep the Claude Code login across rebuilds, and use the host's skills
+  // (read-only). Docker won't mount a missing folder, so initializeCommand
+  // creates it on the host first.
+  "initializeCommand": "mkdir -p \"$HOME/.claude/skills\"",
+  "mounts": [
+    "source=claude-config,target=/home/vscode/.claude,type=volume",
+    "source=${localEnv:HOME}/.claude/skills,target=/home/vscode/.claude/skills,type=bind,readonly"
+  ],
+  "containerEnv": { "CLAUDE_CONFIG_DIR": "/home/vscode/.claude" },
+  // A new volume is root-owned when the image has no ~/.claude to copy from.
+  "postCreateCommand": "sudo chown vscode:vscode /home/vscode/.claude && uv sync",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "charliermarsh.ruff"],
+      "settings": {
+        "python.defaultInterpreterPath": "${containerWorkspaceFolder}/.venv/bin/python",
+        "python.testing.pytestEnabled": true
+      }
+    }
+  }
+}
