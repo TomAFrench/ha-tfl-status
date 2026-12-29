@@ -108,7 +108,7 @@ rest of the file does include your journeys, so share only that part.
 
 Under **Configure**, turn on the iCal link and subscribe to it in your calendar app. The
 app must be able to reach your Home Assistant. With Home Assistant Cloud, remote access
-has to be on. Anyone with the link can read the calendar, so keep it private. You can
+has to be on. The page says so if the link only works at home. Anyone with the link can read the calendar, so keep it private. You can
 replace it in the same place. Calendar apps choose how often to refresh, and some take
 up to a day.
 

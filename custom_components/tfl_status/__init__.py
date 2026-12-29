@@ -33,7 +33,19 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 async def async_setup_entry(hass: HomeAssistant, entry: TflConfigEntry) -> bool:
     """Set up from a config entry."""
     # This goes first, so that a journey added while we wait for TfL isn't missed.
-    entry.async_on_unload(entry.add_update_listener(_async_reload))
+    options = entry.options
+
+    async def async_reload(hass: HomeAssistant, entry: TflConfigEntry) -> None:
+        """Reload when a journey is added, changed or removed."""
+        nonlocal options
+        if entry.options != options:
+            # Only the calendar link changed. That's looked up on each request, and
+            # reloading would stop it working for a moment.
+            options = entry.options
+            return
+        await hass.config_entries.async_reload(entry.entry_id)
+
+    entry.async_on_unload(entry.add_update_listener(async_reload))
     history = StrikeHistory(hass, entry.entry_id)
     await history.async_load()
     client = TflClient(async_get_clientsession(hass), history.async_record)
@@ -71,8 +83,3 @@ async def async_unload_entry(hass: HomeAssistant, entry: TflConfigEntry) -> bool
 async def async_remove_entry(hass: HomeAssistant, entry: TflConfigEntry) -> None:
     """Delete what was recorded for a config entry."""
     await StrikeHistory(hass, entry.entry_id).async_remove()
-
-
-async def _async_reload(hass: HomeAssistant, entry: TflConfigEntry) -> None:
-    """Reload when a journey is added, changed or removed, or the options change."""
-    await hass.config_entries.async_reload(entry.entry_id)

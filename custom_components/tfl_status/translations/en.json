@@ -24,7 +24,11 @@
       },
       "link": {
         "title": "Subscribe to this link",
-        "description": "Add this to your calendar app as a subscription, then select **Submit** to save. Keep it private.\n\n`{url}`"
+        "description": "Add this to your calendar app as a subscription. It works from now on. Keep it private.\n\n`{url}`"
+      },
+      "link_local": {
+        "title": "This link only works at home",
+        "description": "Home Assistant has no address that can be reached from outside your home, so online calendars such as Google Calendar can't use this link. Apps on your home network can.\n\nTo get one that works anywhere, turn on remote access in Home Assistant Cloud, or set an internet address under **Settings > System > Network**. Then come back here.\n\n`{url}`"
       }
     }
   },

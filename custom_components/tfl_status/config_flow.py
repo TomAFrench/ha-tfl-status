@@ -111,8 +111,6 @@ class TflConfigFlow(ConfigFlow, domain=DOMAIN):
 class TflOptionsFlow(OptionsFlow):
     """Turns the iCal feed on and off, and shows its link."""
 
-    _token: str
-
     async def async_step_init(
         self, user_input: dict[str, Any] | None = None
     ) -> ConfigFlowResult:
@@ -123,8 +121,11 @@ class TflOptionsFlow(OptionsFlow):
                 return self.async_create_entry(data={})
             if token is None or user_input.get(CONF_ICAL_RESET):
                 token = secrets.token_urlsafe(32)
-            self._token = token
-            return await self.async_step_link()
+            # Save it before showing the link, so that the link works straight away.
+            self.hass.config_entries.async_update_entry(
+                self.config_entry, options={CONF_ICAL_TOKEN: token}
+            )
+            return self._show_link(token)
 
         fields: dict[Any, Any] = {
             vol.Required(
@@ -135,22 +136,29 @@ class TflOptionsFlow(OptionsFlow):
             fields[vol.Required(CONF_ICAL_RESET, default=False)] = BooleanSelector()
         return self.async_show_form(step_id="init", data_schema=vol.Schema(fields))
 
+    def _show_link(self, token: str) -> ConfigFlowResult:
+        """Show the link, and say so if it only works at home."""
+        step = "link"
+        try:
+            base = get_url(self.hass, allow_internal=False, prefer_cloud=True)
+        except NoURLAvailableError:
+            step = "link_local"
+            try:
+                base = get_url(self.hass)
+            except NoURLAvailableError:
+                base = "http://YOUR-HOME-ASSISTANT:8123"
+        return self.async_show_form(
+            step_id=step,
+            description_placeholders={"url": base + FEED_PATH.format(token=token)},
+        )
+
     async def async_step_link(
         self, user_input: dict[str, Any] | None = None
     ) -> ConfigFlowResult:
-        """Show the link."""
-        if user_input is not None:
-            return self.async_create_entry(data={CONF_ICAL_TOKEN: self._token})
-        try:
-            base = get_url(self.hass, prefer_external=True, prefer_cloud=True)
-        except NoURLAvailableError:
-            base = "http://YOUR-HOME-ASSISTANT:8123"
-        return self.async_show_form(
-            step_id="link",
-            description_placeholders={
-                "url": base + FEED_PATH.format(token=self._token)
-            },
-        )
+        """Finish. The link is already saved."""
+        return self.async_create_entry(data=dict(self.config_entry.options))
+
+    async_step_link_local = async_step_link
 
 
 class JourneyFlow(ConfigSubentryFlow):

@@ -506,3 +506,32 @@ async def test_calendar_link_options(hass: HomeAssistant, setup) -> None:
     assert await submit(ical_enabled=True, ical_reset=False) == first
     assert await submit(ical_enabled=True, ical_reset=True) not in (None, first)
     assert await submit(ical_enabled=False, ical_reset=False) is None
+
+
+@pytest.mark.parametrize(
+    ("internal", "external", "step", "start"),
+    [
+        ("http://10.0.0.5:8123", "https://ha.example.com", "link", "https://ha."),
+        ("http://10.0.0.5:8123", None, "link_local", "http://10.0.0.5:8123/"),
+    ],
+)
+async def test_link_works_as_soon_as_it_is_shown(
+    hass: HomeAssistant, setup, hass_client_no_auth, internal, external, step, start
+) -> None:
+    """Nobody should have to submit the page first, or wait for a reload."""
+    await hass.config.async_update(internal_url=internal, external_url=external)
+    entry = await setup(journey_subentry("Work", WEAVER_TO_WORK))
+    client = await hass_client_no_auth()
+    flows = hass.config_entries.options
+    flow = await flows.async_init(entry.entry_id)
+    loaded = entry.runtime_data
+    result = await flows.async_configure(flow["flow_id"], {"ical_enabled": True})
+    assert result["step_id"] == step
+    url = result["description_placeholders"]["url"]
+    assert url.startswith(start)
+    path = url[url.index("/api/") :]
+    assert (await client.get(path)).status == 200
+    await hass.async_block_till_done()
+    assert entry.runtime_data is loaded
+    flows.async_abort(flow["flow_id"])
+    assert (await client.get(path)).status == 200
