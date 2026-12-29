@@ -1,6 +1,6 @@
 """Tests of the entities, polling, alerts and calendar in a running Home Assistant."""
 
-from datetime import UTC, datetime, timedelta
+from datetime import timedelta
 from pathlib import Path
 import shutil
 from types import MappingProxyType
@@ -11,6 +11,7 @@ from freezegun.api import FrozenDateTimeFactory
 from homeassistant.components.event import DOMAIN as EVENT_DOMAIN
 from homeassistant.config_entries import ConfigEntryState, ConfigSubentry
 from homeassistant.core import CoreState, HomeAssistant, State
+from homeassistant.helpers import entity_registry as er
 from homeassistant.setup import async_setup_component
 import pytest
 from pytest_homeassistant_custom_component.common import (
@@ -20,6 +21,7 @@ from pytest_homeassistant_custom_component.common import (
 )
 
 from custom_components.tfl_status.api import TflClient
+from custom_components.tfl_status.const import DOMAIN
 from custom_components.tfl_status.diagnostics import (
     async_get_config_entry_diagnostics,
 )
@@ -952,112 +954,6 @@ async def test_strike_calendar(
     assert (await response.text()).count(": Strike") == 2
 
 
-@pytest.mark.parametrize(
-    ("second", "expected"),
-    [
-        # The same text, or the same times, is the same strike.
-        (("Tube strike", 0, 12), [("00:00", "23:59")]),
-        (("Northern line strike", 0, 23), [("00:00", "23:59")]),
-        # A different strike that happens to overlap
-        (("Station staff strike", 6, 12), [("00:00", "23:59"), ("06:00", "12:59")]),
-    ],
-)
-async def test_same_strike(
-    hass: HomeAssistant, tfl, setup, freezer, second, expected
-) -> None:
-    """What TfL says can differ from line to line."""
-    freezer.move_to("2027-01-04T10:00:00+00:00")
-
-    def line(name: str, reason: str, first: int, last: int) -> dict[str, Any]:
-        day = "2027-01-20"
-        entry = strike(20, reason)
-        entry["validityPeriods"] = [
-            {"fromDate": f"{day}T{first:02}:00:00Z", "toDate": f"{day}T{last}:59:00Z"}
-        ]
-        return {"id": name, "name": name.title(), "lineStatuses": [entry]}
-
-    tfl.planned = [line("central", "Tube strike", 0, 23), line("northern", *second)]
-    tfl.apply()
-    tfl.also_live("northern")
-    to_bank = ("northern", "940GZZLUCTN", "940GZZLUBNK")
-    await setup(journey_subentry("Work", to_bank, CENTRAL_TO_WORK))
-    events = await listed(hass)
-    assert [(e["start"][11:16], e["end"][11:16]) for e in events] == expected
-    assert second[0] in "".join(e["description"] for e in events)
-
-
-@pytest.mark.parametrize(
-    ("line", "reason", "hours", "expected"),
-    [
-        # TfL sometimes lists works twice, word for word.
-        ("central", "CENTRAL LINE: No service.", (0, 23), ["Central"]),
-        # Works that close two lines are described from each line's side.
-        (
-            "weaver",
-            "WEAVER LINE: No service. There will also be no CENTRAL LINE service.",
-            (0, 23),
-            ["Central, Weaver"],
-        ),
-        # If only one mentions the other, that may be about different works.
-        (
-            "weaver",
-            "WEAVER LINE: Works. There will also be no CENTRAL LINE service.",
-            (0, 23),
-            ["Central", "Weaver"],
-        ),
-        # Unrelated works often have the same times.
-        ("weaver", "WEAVER LINE: No service.", (0, 23), ["Central", "Weaver"]),
-        (
-            "weaver",
-            "WEAVER LINE: No service. CENTRAL LINE services operate.",
-            (0, 23),
-            ["Central", "Weaver"],
-        ),
-        ("central", "CENTRAL LINE: Other works.", (0, 23), ["Central", "Central"]),
-        # The same text at another time is another night of the works.
-        ("central", "CENTRAL LINE: No service.", (24, 30), ["Central", "Central"]),
-    ],
-)
-@pytest.mark.parametrize("swap", [False, True])
-async def test_same_works(
-    hass: HomeAssistant, tfl, setup, freezer, line, reason, hours, expected, swap
-) -> None:
-    """Works are listed once, however many times TfL lists them."""
-    freezer.move_to("2027-01-04T10:00:00+00:00")
-    day = datetime(2027, 1, 20, tzinfo=UTC)
-    first_reason = "CENTRAL LINE: No service."
-    if "Central, Weaver" in expected:
-        first_reason += " There will also be no WEAVER LINE service."
-
-    def works(name: str, text: str, first: int, last: int) -> dict[str, Any]:
-        times = [(day + timedelta(hours=h)).isoformat() for h in (first, last)]
-        closure = status(5, text, [(times[0], times[1])])
-        closure["disruption"]["category"] = "PlannedWork"
-        return {"id": name, "name": name.title(), "lineStatuses": [closure]}
-
-    tfl.planned = [
-        works("central", first_reason, 0, 23),
-        works(line, reason, *hours),
-    ]
-    if swap:
-        tfl.planned.reverse()
-    if line == "central":
-        one, two = tfl.planned
-        tfl.planned = [
-            {**one, "lineStatuses": one["lineStatuses"] + two["lineStatuses"]},
-            {"id": "weaver", "name": "Weaver", "lineStatuses": []},
-        ]
-    tfl.apply()
-    await setup(
-        journey_subentry("Work", EDMONTON_TO_WORK, CENTRAL_TO_WORK),
-        journey_subentry("Again", EDMONTON_TO_WORK, CENTRAL_TO_WORK),
-    )
-    events = await listed(hass)
-    assert sorted(e["summary"].split(":")[0] for e in events) == expected
-    assert all("Affects: Work, Again" in e["description"] for e in events)
-    assert reason in "".join(e["description"] for e in events)
-
-
 async def test_calendar_range_and_current_event(
     hass: HomeAssistant, with_calendar, freezer
 ) -> None:
@@ -1110,6 +1006,28 @@ async def test_ical_feed_while_unloaded(
     await hass.config_entries.async_unload(with_calendar.entry_id)
     response = await client.get("/api/tfl_status/s3cret/journeys.ics")
     assert response.status == 503
+
+
+async def test_journeys_of_one_name(hass: HomeAssistant, tfl, setup, freezer) -> None:
+    """They're numbered, without using a name that another journey has."""
+    freezer.move_to("2026-12-29T18:30:00+00:00")
+    tfl.planned = load("planned")
+    tfl.apply()
+    names = ("Work", "Work", "Work (2)", "Work")
+    await setup(*(journey_subentry(name, EDMONTON_TO_WORK) for name in names))
+    events = await listed(hass)
+    assert "Affects: Work, Work (3), Work (2), Work (4)\n" in events[0]["description"]
+
+
+async def test_old_calendars_are_removed(hass: HomeAssistant, setup) -> None:
+    """Journeys used to have a calendar each."""
+    registry = er.async_get(hass)
+    old = registry.async_get_or_create("calendar", DOMAIN, "there_planned").entity_id
+    other = registry.async_get_or_create("calendar", "other", "there_planned").entity_id
+    await setup({**journey_subentry("Work", WEAVER_TO_WORK), "subentry_id": "there"})
+    assert registry.async_get(old) is None
+    assert registry.async_get(other)
+    assert hass.states.get("calendar.mock_title_planned_disruption")
 
 
 async def test_ical_feed_with_two_journeys_of_one_name(

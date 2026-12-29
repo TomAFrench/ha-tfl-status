@@ -5,23 +5,39 @@ from __future__ import annotations
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 import hashlib
+from itertools import chain, count
 import re
 
-from homeassistant.components.calendar import CalendarEntity, CalendarEvent
+from homeassistant.components.calendar import DOMAIN as CALENDAR_DOMAIN
+from homeassistant.components.calendar import (
+    CalendarEntity,
+    CalendarEvent,
+)
 from homeassistant.core import HomeAssistant
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 from homeassistant.util import dt as dt_util
 
+from .const import DOMAIN, WEEKDAYS
 from .coordinator import PlannedCoordinator, TflConfigEntry
 from .entity import ATTRIBUTION, integration_device_info
-from .models import Disruption, Journey, Period
+from .models import LONDON, Disruption, Journey, Period
 
 PARALLEL_UPDATES = 0
 
 
-# How TfL says that works on one line are closing another as well
-_ALSO_CLOSED = re.compile(r"also be no (.+?) LINE\b", re.IGNORECASE)
+# How TfL says that works on one line are closing another as well. Lines are in
+# capitals, unlike stations of the same name.
+_ALSO_CLOSED = re.compile(r"\b[Aa]lso (?:be )?no\b(.*?)(?:[.;]|\buse\b|$)", re.DOTALL)
+_LINE = re.compile(r"\b([A-Z][A-Z&' ]*[A-Z]) LINE\b")
+_LONG_NAMES = {"DLR": "DOCKLANDS LIGHT RAILWAY"}
+
+# TfL's standing notice for the Waterloo & City line. Its weekends aren't news.
+_WEEKDAYS_ONLY = re.compile(
+    r"\bservice operates\b.*\bMonday to Friday only\b", re.DOTALL
+)
+_ALL_CLOSED = 4  # TfL's severity for a planned closure of a whole line
 
 
 async def async_setup_entry(
@@ -30,50 +46,80 @@ async def async_setup_entry(
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     """Add one calendar for all journeys."""
+    # Journeys used to have a calendar each.
+    registry = er.async_get(hass)
+    for subentry in entry.runtime_data.journey_subentries:
+        old_id = f"{subentry.subentry_id}_planned"
+        if old := registry.async_get_entity_id(CALENDAR_DOMAIN, DOMAIN, old_id):
+            registry.async_remove(old)
+
     if entry.runtime_data.journey_subentries:
         async_add_entities([PlannedCalendar(entry)])
 
 
-@dataclass
-class _Work:
-    """A strike or closure, which TfL may list several times over."""
+@dataclass(frozen=True)
+class _Listing:
+    """One period of one of TfL's entries, and the journeys that it affects."""
 
-    start: datetime
-    end: datetime
-    entries: list[Disruption]
-    affected: set[str]
+    period: Period
+    entry: Disruption
+    affected: frozenset[str]
 
-    def includes(self, other: Disruption, period: Period) -> bool:
-        """Return whether an entry is for the same strike or closure.
+    @property
+    def order(self) -> tuple[Period, str, str, str]:
+        """Return a sort key that doesn't depend on the order of TfL's list."""
+        entry = self.entry
+        return self.period, entry.line_name, entry.reason, entry.description
+
+    def is_same_work(self, other: _Listing) -> bool:
+        """Return whether both are for the same strike or closure.
 
         Unrelated closures often have the same times, so that isn't enough for them.
         Their texts must name each other's lines: if only one does, the other may be
         for different works on its line.
         """
-        start, end = period
-        if start > self.end or end < self.start:
+        one, two = self.entry, other.entry
+        if (
+            one.is_strike != two.is_strike
+            or self.period[0] > other.period[1]
+            or other.period[0] > self.period[1]
+        ):
             return False
-        same_times = period == (self.start, self.end)
-        return any(
-            entry.is_strike == other.is_strike
-            and (
-                entry.reason == other.reason
-                or (
-                    same_times
-                    and (
-                        entry.is_strike
-                        or (_also_closes(entry, other) and _also_closes(other, entry))
-                    )
-                )
-            )
-            for entry in self.entries
+        same_line = one.line_id == two.line_id
+        if one.reason == two.reason:
+            # Without a text, it's only the kind, which says little.
+            return same_line or one.reason != one.description
+        if same_line and one.severity == two.severity == _ALL_CLOSED:
+            # The same stretch can't be closed twice over.
+            return one.routes == two.routes
+        return self.period == other.period and (
+            one.is_strike or (_also_closes(one, two) and _also_closes(two, one))
         )
 
 
-def _also_closes(closure: Disruption, other: Disruption) -> bool:
-    """Return whether the text of a closure says that it closes the other's line."""
-    name = other.line_name.casefold().removesuffix(" line")
-    return name in (n.casefold() for n in _ALSO_CLOSED.findall(closure.reason))
+def _capitals(entry: Disruption) -> str:
+    """Return a line's name as it is in TfL's texts."""
+    return entry.line_name.upper().removesuffix(" LINE")
+
+
+def _also_closed(entry: Disruption) -> str:
+    """Return the parts of a text that say what else is closed."""
+    return "\n".join(_ALSO_CLOSED.findall(entry.reason))
+
+
+def _also_closes(entry: Disruption, other: Disruption) -> bool:
+    """Return whether a text says that the other entry's line is closed too."""
+    name = _capitals(other)
+    names = "|".join(re.escape(n) for n in (name, _LONG_NAMES.get(name, name)))
+    return bool(re.search(rf"\b(?:{names})\b", _also_closed(entry)))
+
+
+def _is_usual(entry: Disruption, period: Period) -> bool:
+    """Return whether this is a weekend on a line that never runs at weekends."""
+    return bool(
+        period[0].astimezone(LONDON).weekday() >= WEEKDAYS.index("sat")
+        and _WEEKDAYS_ONLY.search(entry.reason)
+    )
 
 
 def planned_events(
@@ -84,59 +130,74 @@ def planned_events(
     It's one event however many lines and journeys it affects.
     """
     blocked = {n: j.blocked_periods(disruptions) for n, j in journeys.items()}
-    found = sorted(
-        (
-            (period, i, affected)
-            for i, disruption in enumerate(disruptions)
-            for period in disruption.periods
-            if period[0] < period[1]
-            and (affected := {n for n in journeys if (i, period) in blocked[n]})
-        ),
-        key=lambda item: item[:2],
-    )
-    works: list[_Work] = []
-    for period, i, affected in found:
-        entry = disruptions[i]
-        for work in works:
-            if work.includes(entry, period):
-                work.end = max(work.end, period[1])
-                work.entries.append(entry)
-                work.affected |= affected
-                break
-        else:
-            works.append(_Work(*period, [entry], affected))
-    return [
-        _event(work, {n: j for n, j in journeys.items() if n in work.affected})
-        for work in works
-    ]
+    works: list[list[_Listing]] = []
+    for i, entry in enumerate(disruptions):
+        for period in entry.periods:
+            affected = frozenset(n for n in journeys if (i, period) in blocked[n])
+            if not affected or period[0] >= period[1] or _is_usual(entry, period):
+                continue
+            listing = _Listing(period, entry, affected)
+            # This may link works that seemed to be separate until now.
+            same = [w for w in works if any(map(listing.is_same_work, w))]
+            works = [w for w in works if w not in same]
+            works.append([listing, *chain.from_iterable(same)])
+    events = [_event(work, journeys) for work in works]
+    events.sort(key=lambda e: (e.start, e.end, e.summary, e.description))
+    used = set()
+    for event in events:
+        if event.uid in used:
+            event.uid = _uid(event.uid, event.end.isoformat(), event.description)
+        used.add(event.uid)
+    return events
 
 
-def _event(work: _Work, affected: dict[str, Journey]) -> CalendarEvent:
+def _uid(*parts: str) -> str:
+    """Return an ID made from what identifies an event."""
+    return f"{hashlib.sha256('|'.join(parts).encode()).hexdigest()[:32]}@tfl_status"
+
+
+def _event(work: list[_Listing], journeys: dict[str, Journey]) -> CalendarEvent:
     """Return an event that says whether it matters to the affected journeys."""
-    lines = sorted({entry.line_name for entry in work.entries})
+    work = sorted(work, key=lambda listing: listing.order)
+    entries = [listing.entry for listing in work]
+    start = min(listing.period[0] for listing in work)
+    end = max(listing.period[1] for listing in work)
+    names = frozenset().union(*(listing.affected for listing in work))
+    affected = {n: j for n, j in journeys.items() if n in names}
+    lines = sorted({entry.line_name for entry in entries})
     kinds = dict.fromkeys(
-        "Strike" if entry.is_strike else entry.description for entry in work.entries
+        "Strike" if entry.is_strike else entry.description for entry in entries
     )
-    reason = "\n\n".join(dict.fromkeys(entry.reason for entry in work.entries))
-    local_start, local_end = dt_util.as_local(work.start), dt_util.as_local(work.end)
+    reason = "\n\n".join(dict.fromkeys(entry.reason for entry in entries))
+    local_start, local_end = dt_util.as_local(start), dt_util.as_local(end)
     if local_end <= local_start:
         # The clocks go back in between, so it seems to end before it starts.
         # Home Assistant refuses that, so end it when the clock catches up.
-        local_end = dt_util.as_local(work.start + timedelta(hours=1))
-    period = (work.start, work.end)
-    hit = [name for name, j in affected.items() if j.hits_travel_times(period)]
+        local_end = dt_util.as_local(start + timedelta(hours=1))
+    hit = [
+        name
+        for name, j in affected.items()
+        if any(j.hits_travel_times(x.period) for x in work if name in x.affected)
+    ]
     timing = (
         f"During your travel times: {', '.join(hit)}"
         if hit
         else "Outside your usual travel times"
     )
-    identity = f"{'|'.join(lines)}|{reason}|{work.start.isoformat()}"
+    # An ID stays the same if a journey is added on another of the lines. So it has all
+    # of the lines that a text says are closed, whether or not they're used.
+    if entries[0].is_strike:
+        identity = "strike"
+    else:
+        closed = {_capitals(entry) for entry in entries}
+        closed.update(n for e in entries for n in _LINE.findall(_also_closed(e)))
+        identity = ",".join(sorted(closed))
     return CalendarEvent(
         start=local_start,
         end=local_end,
         summary=f"{', '.join(lines)}: {', '.join(kinds)}",
         description=f"{timing}\nAffects: {', '.join(affected)}\n\n{reason}",
-        uid=f"{hashlib.sha256(identity.encode()).hexdigest()[:32]}@tfl_status",
+        uid=_uid(identity, start.isoformat()),
     )
 
 
@@ -175,14 +236,14 @@ class PlannedCalendar(CoordinatorEntity[PlannedCoordinator], CalendarEntity):
 
 
 def named_journeys(entry: TflConfigEntry) -> dict[str, Journey]:
-    """Return the journeys by name.
-
-    Two may have the same name, so fall back to telling them apart by ID.
-    """
+    """Return the journeys by name, with a number after any name that's taken."""
     data = entry.runtime_data
+    names = {subentry.title for subentry in data.journey_subentries}
     journeys: dict[str, Journey] = {}
     for subentry in data.journey_subentries:
         name = subentry.title
-        key = name if name not in journeys else subentry.subentry_id
-        journeys[key] = data.journeys[subentry.subentry_id]
+        numbers = count(2)
+        while name in journeys or (name != subentry.title and name in names):
+            name = f"{subentry.title} ({next(numbers)})"
+        journeys[name] = data.journeys[subentry.subentry_id]
     return journeys
